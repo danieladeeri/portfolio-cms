@@ -1,1 +1,522 @@
-{"title": "Case Study: Figureflow", "slug": "figureflow", "tagline": "AI-driven financial intelligence for modern businesses.", "client": "Figureflow", "category": "Product Design, Web Design, Branding & Marketing Design", "role": "", "date": "2026-01-15T12:00:00.000Z", "websiteUrl": "https://www.linkedin.com/company/figureflowab/", "cover": "KtfSP97Hml0CdxrayLyuHhdTw.webp", "logo": "JmH920ET0Z2rPnAxfimp2fkaLnA.svg", "logoBackground": "#ffffff", "summaryHtml": "<p>FigureFlow is an AI SAAS financial platform that empowers businesses by combining conversational AI (ask any question about your finances and get data-driven answers), forecasting tools to predict business performance, Insights, and smart reporting that simplifies financial operations. It also includes localised compliance features like Sweden Annual Report Generation.</p><p>The work shared in this portfolio is the version as of January, 2026. Any changes or updates to development and branding are post-hand-off implementations.</p>", "links": [], "showcase": [], "overview": [{"heading": "The challenge", "html": "<p>Financial data is scattered across too many tools, leaving leaders without a clear, up-to-date picture, while pulling it together is time-consuming, error-prone, wastes teams’ time on repetitive admin work, and is made worse by financial tools that are visually dense and designed only for experts.</p>"}, {"heading": "The solution", "html": "<p>All your key numbers live in one place, with always-up-to-date insights and forecasts, automatically generated reports, clear explanations of what the numbers mean, and instant answers to finance questions in plain language.</p>"}, {"heading": "The model", "html": "<p>Figureflow lets businesses and users onboard to the platform and plug in their systems, such as ERPs, banking systems, or relevant files, to feed data into Figureflow and work in a bidirectional manner.</p>"}], "sections": [{"title": "Product Design", "blocks": [{"type": "richText", "html": "<p>The product experience for Figureflow is a continuous development and refinement. User feedback, feature requests, market expectations, and product improvements all inform the design decisions.</p><h3>Modules</h3><p>The app consists of the following modules:</p><ul><li>Onboarding</li><li>Dashboard</li><li>Insights</li><li>Forecasting</li><li>Reports</li><li>AI Query</li><li>Data Sources</li><li>Notifications</li><li>Help &amp; Support</li><li>Settings</li></ul><p>Each of these modules will be reviewed in this body of work, accompanied by a brief explanation of their different sections and functions.</p><h3>Onboarding</h3><p>The onboarding experience is designed to feel guided and \"easy\". Sections includes:</p><ul><li>Sign-in/Sign-up pages</li><li>Business profile setup for first time users or users that have just signed up</li><li>Billing</li></ul>"}, {"type": "gallery", "items": [{"file": "r9d1c73ln2OpMTGBU3zST2SaY.png", "size": "half", "alt": ""}, {"file": "72hApK9EKyodJ0dbjIft9cORmRg.png", "size": "half", "alt": ""}, {"file": "88R45tUBSxjh4ihqnYiQjZwkks.png", "size": "half", "alt": ""}, {"file": "40SajKt96GqrVKu4m4F7sLjwLfM.png", "size": "half", "alt": ""}]}, {"type": "richText", "html": "<h3>Dashboard</h3><p>The Dashboard is designed to answer one core question immediately: \"How healthy is my business right now?\"</p><p>Instead of overwhelming users with raw accounting data, it surfaces what matters most — financial health, key metrics, forecasts, and risks in a structured and explainable way.</p><h4>Financial Health Summary</h4>"}, {"type": "gallery", "items": [{"file": "ZFabjmvuBbY3clN31UybHsIrWso.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>At the top, users can switch between:</p><ul><li>General</li><li>Profit &amp; Loss</li><li>Balance Sheet</li><li>Cash Flow</li></ul><p>The “General” view translates financial data into a readable executive summary. Instead of numbers alone, users get context:</p><p>Revenue performance, expense behavior, liquidity position, and overall stability explained in plain language. This reduces reliance on accounting knowledge and increases clarity.</p><h4>KPI Overview</h4><p>A focused 4-KPI strip highlights:</p><ul><li>Cash Runway</li><li>Burn Rate</li><li>Gross Margin</li><li>Net Cash Flow</li></ul><p>This can also be expanded by adding more KPIs to highlight. Users can also click on each KPIs for a detailed overview which then leads to the insights section.</p><h4>Forecast Snapshot</h4><p>The Forecast section combines:</p><ul><li>A visual projection graph</li><li>An AI-generated summary</li></ul><p>Users see expected revenue trends, cost behavior, and net income outlook alongside the reasoning behind those projections.</p><p>This shifts the product from not only reporting the past to present but also preparing for the future.</p><h4>AI Assistant/AI Query</h4><p>The right-side assistant and the AI Query section of the app makes finance conversational. This section is readily available across different sections of the app</p><p>Users can ask:</p><ul><li>Revenue trend questions</li><li>Margin comparisons</li><li>Working capital checks, and alot more based on their data.</li></ul><p>It removes friction from financial exploration and makes insights conversational and accessible in natural language.</p><h4>System View/Section</h4>"}, {"type": "gallery", "items": [{"file": "N01kpJ7R8LSCH2AEAnwtsVHOmCo.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>Switching to “System” changes the focus from analysis to management.</p><p>Users can:</p><ul><li>Manage data sources</li><li>Resume reports</li><li>Monitor alerts</li><li>Switch organizations</li></ul><p>This keeps financial insight and operational control clearly separated.</p><h4>The Design Intent for this Dashboard</h4><p>Figureflow Dashboard can be considered  a decision surface built for businesses and it balances three layers :</p><ul><li>What happened</li><li>Why it happened</li><li>What might happen next</li></ul><h3>Insights Module</h3>"}, {"type": "gallery", "items": [{"file": "2IY1LkzDZ35OIXNS4qx5sAlC7k.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>The Figureflow insights module moves beyond reporting to interpretation, it also highlights whats needs attention and why. Generally it turns Financial Data into actionable signals.</p><p>The Insights module is divided into 5 core sections:</p><ul><li><strong>Liquidity</strong></li><li><strong>Efficiency</strong></li><li><strong>Profitability</strong></li><li><strong>Solvency</strong></li><li>And the Alert panel</li></ul><p>Each category displays the key metrics relevant to that financial dimension.</p><p>For example:</p><ul><li>Liquidity focuses on cash flow, runway, working capital, etc</li><li>Efficiency focuses on burn rate, payable cycles, operational ratios, etc.</li><li>Profitability focuses on margins, net income, EBITDA. etc</li><li>Solvency focuses on long-term stability and financial leverage.</li></ul><h4>Detailed KPI View</h4>"}, {"type": "gallery", "items": [{"file": "V5qYMTaKjrC5Se8mBsTJKgW8ss.png", "size": "half", "alt": ""}, {"file": "kCvBNQ2kWooFwgRPZeM07i1FeI.png", "size": "half", "alt": ""}]}, {"type": "richText", "html": "<p>Each KPI can be expanded into a detailed view. Users can switch between:</p><ul><li>Overview (visual trend)</li><li>Data Table (monthly breakdown)</li></ul><p>The Overview shows:</p><ul><li>Historical performance</li><li>Projected values</li><li>Variance from previous month</li></ul><p>The Data Table provides full transparency for finance teams who want exact figures.</p><p>Below both views, an AI summary and on the right side Alerts panel and configuration.</p><h4>Alerts panel &  Configuration</h4><p>The alerts are grouped by category based on the financial data, and each alert shows:</p><ul><li>Severity (warning/critical)</li><li>Threshold Comparison</li><li>Time context</li><li>Quick \"Review\" Action</li></ul><p>This makes the system proactive rather than reactive. As users don’t have to discover problems themselves.</p><p>Thresholds for these alerts also exist; they allow users to:</p><ul><li>Adjust alert limits</li><li>Toggle warnings on/off</li><li>Customize thresholds per metric</li></ul>"}, {"type": "gallery", "items": [{"file": "BfCbwUnhT8WciJHxs1YU10e3aDg.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>Actual examples include setting minimum cash runway, defining acceptable burn rate, or adjusting current ratio targets.  This supports different business models. A startup and a mature company shouldn't share the same risk tolerance.</p><h4>Alert Deep Dive</h4>"}, {"type": "gallery", "items": [{"file": "kJC4etxKpllaahmXLNubTjRJf4.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>When a user opens an alert the system provides:</p><ul><li>Executive summary</li><li>Root causes</li><li>Contributing factors</li><li>Impact assessment (financial, operational, strategic)</li><li>Risk level &amp; timeline</li><li>Recommended actions</li></ul><p>This transforms alerts from simple warnings into structured decision briefs.</p><h3>Forecasting</h3><p>Forecasting is where Figureflow moves from showing what happened to predicting what's next. Users build financial models inside the platform using their real connected data — no exporting to Excel, no disconnected spreadsheets.</p><h4>Model Overview</h4>"}, {"type": "gallery", "items": [{"file": "47RkUhbm20J9k6pJR1P0ygQ3vg.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>Selecting one indicator (e.g., Revenue) isolates it on the chart with tooltips showing exact values and year-over-year change. The summary adapts to focus on that metric's trajectory and risks.</p><p>Users can also compare two models side by side. The chart overlays both on one timeline, and the AI generates a summary explaining where they diverge and why.</p><h4>Single Metric & Model comparison</h4><p>The forecasting home screen shows all models as tabs, each with a version number. One model is marked as the <strong>Master Model</strong> — the active forecast the business runs on.</p>"}, {"type": "gallery", "items": [{"file": "3sP3bhg0kpEPAhlA8Gqyz4NnsDg.png", "size": "half", "alt": ""}, {"file": "S5PFdsKiLjtsdonUU3D1MlUbOI.png", "size": "half", "alt": ""}]}, {"type": "richText", "html": "<p>Users filter by financial indicators (Revenue, Operating Expenses, etc.) and the chart updates to show actuals alongside projections. Forecast years are styled in purple so the line between real data and projections is always clear. Below the chart, the AI writes a plain-language summary of the trends and drivers, and users can ask follow-up questions from a prompt input beneath it.</p><p><strong>Assumptions Panel</strong> — Breaks down the model's key drivers on the right: Expense growth, Revenue trajectory, and Runway estimate. Keeps the \"why\" behind the forecast always visible.</p><p><strong>Forecasting Assistant</strong> — A dedicated AI chat with suggested prompts like \"Extend runway to 12 months\" or \"Break even by 2026.\" Users describe a goal, and the assistant adjusts the model accordingly.</p><h4>Direct Editor</h4>"}, {"type": "gallery", "items": [{"file": "LqSjwvloWkfdlKlLAj0gqHvLr64.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>The spreadsheet-style interface where users edit actual numbers, organized by Income Statement, Balance Sheet, and Cashflow Statement. Columns are split into <strong>Actual</strong> (historical) and <strong>Forecast</strong> (projected, in purple). Users click any cell to edit, with clear labels showing exactly what's being changed.</p><p>Top tools include an <strong>Indicator Guide</strong> (explains what each item means) and <strong>Set Budget</strong> (define targets the model tracks against).</p><h4>AI Chat & Version Control</h4><p>Every save creates a new version with a change log (e.g., \"Price Change updated to 6% → 23 cells recalculated\"). Users can switch versions or undo.</p><p>After each edit, the AI responds with context — how the change affects break-even, cash flow, or margins. A prompt input lets users ask questions or request adjustments without touching cells. It's a spreadsheet that talks back.</p><h3>Other sections</h3><h4>Reports</h4><p>Reports lets users generate professional, board-ready documents in minutes. Annual reports, investor updates, and board decks, all auto-filled with live data from the platform. Templates are customizable, always reflect the latest numbers, and can be shared or exported securely.</p>"}, {"type": "gallery", "items": [{"file": "HjoAQSud5E76t1imEVAnYUptdnM.png", "size": "half", "alt": ""}, {"file": "1e5EuUuee3GUU795gwaOIwcTqHk.png", "size": "half", "alt": ""}]}, {"type": "richText", "html": "<h4>Data Sources</h4>"}, {"type": "gallery", "items": [{"file": "dKbEPCPA15jUKLbL8sUnEhNSNY8.png", "size": "half", "alt": ""}, {"file": "yvieFtEqZTU2CeNnOJfQyjbDYs4.png", "size": "half", "alt": ""}]}, {"type": "richText", "html": "<p>This is where users connect their systems to Figureflow. ERPs, banking platforms, accounting tools, or uploaded files. Once connected, data flows in automatically and stays in sync, so every insight, forecast, and report is built on real, up-to-date numbers.</p><h4>Notifications</h4>"}, {"type": "gallery", "items": [{"file": "ndmtMXeUcHYoSFjaidkUJPzXU.png", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>Keeps users informed on what matters. Budget thresholds, forecast changes, report completions, or anything that needs attention. Notifications surface important financial events without overwhelming the user.</p><h4>Settings</h4><p>Where users manage their account. Profile details, team access and permissions, and billing. For businesses with multiple users, this is also where roles are configured to control who can view, edit, or manage different parts of the platform.</p><h4>Help & Support</h4><p>A self-serve resource hub with FAQs, how-to videos, and direct access to the support team. Designed to help users get unstuck quickly without leaving the platform</p>"}], "anchor": "product-design"}, {"title": "Marketing Design", "blocks": [{"type": "richText", "html": "<p>Crafted motion assets, social media graphics, and ad creatives to support product launches and drive brand awareness across channels.</p><h3>Motion</h3><h4>Product Launch Video</h4>"}, {"type": "video", "file": "zvhMsGWLCQCo4Q3OlL9MIcs5qqI.mp4"}, {"type": "richText", "html": "<h3>Statics and Ad designs</h3>"}, {"type": "gallery", "items": [{"file": "OSqvmAcxPWrEgWqGNZRgge0YQRY.png", "size": "half", "alt": ""}, {"file": "QTK0AC90fCDjrwOpH9aQu5Fmh0.png", "size": "half", "alt": ""}, {"file": "fQXdPjViGWzyEZ4QKK5lWsskszg.png", "size": "half", "alt": ""}, {"file": "ZVMBaaEVTx71HJGy9Hgp9xW8gqQ.png", "size": "half", "alt": ""}, {"file": "E1JzcJKrOfpkGFSwzDYGMrUyqos.png", "size": "half", "alt": ""}, {"file": "6vWtn27Lssrr1e7cMubqYkuTWAw.png", "size": "half", "alt": ""}]}], "anchor": "marketing-design"}, {"title": "Website Design", "blocks": [{"type": "richText", "html": "<p>The goal of the website design was to introduce FigureFlow to the market with a modern, trustworthy, and product-driven presence. It needed to highlight who it serves (Founders, CEOs, Finance Managers &amp; Teams), communicate its solutions, and visually connect the brand with the product experience through motion and storytelling.</p><h3>Web Motion</h3>"}, {"type": "video", "file": "6SwJnadfzBoLaO1uzPtDLXQU.mp4"}, {"type": "richText", "html": "<h3>Main Landing Page</h3>"}, {"type": "gallery", "items": [{"file": "hpJuJxkZnO9ipbiVkR8pgKPuSs.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<h3>Annual Report Landing Page</h3>"}, {"type": "gallery", "items": [{"file": "5mHoKkWdq4b3yKowgpXQ14OO0s.png", "size": "full", "alt": ""}]}], "anchor": "website-design"}, {"title": "Brand Design", "blocks": [{"type": "richText", "html": "<p>Figureflow needed a brand that feels credible and enterprise-ready while remaining accessible to non-finance founders, and that can scale seamlessly across product UI, dashboards, marketing, and investor-facing materials balancing approachability with authority.</p><h3>Strategy</h3><p>Figureflow positions itself as a decision-making partner rather than just a dashboard, an intelligent guide that explains why numbers matter while delivering a modern CFO experience for startups and growing businesses.</p><p>Think about \"Financial Clarity, without Confusion\"</p>"}, {"type": "gallery", "items": [{"file": "NnOnuUk3njE0faGRRQuEuNObhmw.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<p>Brand Personality is centered around the following:</p><p><strong>Clarity</strong>: No noise or no unnecessary decoration<br><strong>Intelligence</strong>: Insight-driven by AI<br><strong>Calmness</strong>: Reduces anxiety around finances<br><strong>Trust</strong>: Feels secure and reliable<br><strong>Forward-looking</strong> : Built for planning and not just reporting</p><h3>Visual Identity Direction</h3><h4>Logo Concept</h4><p>The early stage of this logo work began with a logo case study, which the Figureflow team approved for production; this also marked the first stage of the project's practical deliverables. You can view it here before proceeding.</p><p>The Figureflow logo is built around the idea of movement and progression, numbers flowing into insights featuring a modular, balanced geometry that works seamlessly as both a wordmark and an icon, and is optimised for dashboards, app icons, and marketing use.</p>"}, {"type": "gallery", "items": [{"file": "IC7HAwbjrvJR8pZi5zyJL7qRBQ.webp", "size": "full", "alt": ""}, {"file": "HMxi2JukELtPhRITHBsUQwgVsME.webp", "size": "full", "alt": ""}, {"file": "hbLdEM30km5KGDiAZy7fvU0Qmyw.webp", "size": "full", "alt": ""}, {"file": "MCrrM0snYk5j7kRRWVp3EOOzG5o.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<h4>Color System</h4><p>Figureflow’s color system is built around a focused primary palette of purple and shades of red, supported by neutral black and white for balance and clarity.</p><p>Purple represents intelligence, analysis, and long-term thinking, while red is used deliberately to surface key actions, changes, and critical financial signals. Controlled tonal ranges and gradient variations allow the colors to scale across UI states, data visualization, and brand applications.</p><p>The system is designed to be expressive and ensure consistency across product, marketing, and brand touchpoints.</p>"}, {"type": "gallery", "items": [{"file": "WrztPB8lhjT2re7NC7U8beF2DT0.webp", "size": "full", "alt": ""}, {"file": "8R5bhDfYvNEIveTXXSA7Q7rh0.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<h4>Typography</h4>"}, {"type": "gallery", "items": [{"file": "0jeU0WnmtOpQKHrWhVY8TETY.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<h4>Brand Pattern</h4>"}, {"type": "gallery", "items": [{"file": "zhvACXphhD6twJChQrtEqC98xw.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<h4>Imagery</h4>"}, {"type": "gallery", "items": [{"file": "bks5jF4C3FLOZnoOvCn4qARms.webp", "size": "full", "alt": ""}]}, {"type": "richText", "html": "<h4>Application and Use cases</h4><p>The identity system scales across:<br>- Web app dashboards<br>- Website<br>- Social media, motion and launch assets<br>- Pitch decks<br>- Financial reports</p>"}, {"type": "gallery", "items": [{"file": "DcDKXV3WHMXSWATbZCFdzm2lbnY.webp", "size": "full", "alt": ""}, {"file": "3MkbLJWFNIGzWViXIfsaT8LLM.webp", "size": "full", "alt": ""}, {"file": "YWy3DL35EFxDYpaeHyaMeScrih0.webp", "size": "full", "alt": ""}, {"file": "L61oJz52WDqo3moHAKjnW8G0.webp", "size": "full", "alt": ""}, {"file": "OuznhE27Upjdgw9lGthZpZc.webp", "size": "full", "alt": ""}, {"file": "0wnTydjGYLx3WKQRf2UP5vRiCc.webp", "size": "full", "alt": ""}, {"file": "KEYgAKjAwdQ37GcBLTXXYd8gSAM.webp", "size": "full", "alt": ""}, {"file": "iOJdnh8EpP83onqT5QPo6sNRUU.webp", "size": "full", "alt": ""}, {"file": "PgPHRO0X9J9A90uesvEPHBMaQk.webp", "size": "full", "alt": ""}]}], "anchor": "brand-design"}], "meta": {"title": "Case Study: Figureflow - Daniel Adeeri's Portfolio", "description": "AI-driven financial intelligence for modern businesses.. Product Design, Web Design, Branding & Marketing Design project by Daniel Adeeri"}}
+{
+ "title": "Case Study: Figureflow",
+ "slug": "figureflow",
+ "tagline": "AI-driven financial intelligence for modern businesses.",
+ "client": "Figureflow",
+ "category": "Product Design, Web Design, Branding & Marketing Design",
+ "role": "",
+ "date": "2026-01-15T12:00:00.000Z",
+ "websiteUrl": "https://www.linkedin.com/company/figureflowab/",
+ "cover": "KtfSP97Hml0CdxrayLyuHhdTw.webp",
+ "logo": "JmH920ET0Z2rPnAxfimp2fkaLnA.svg",
+ "logoBackground": "#ffffff",
+ "summaryHtml": "<p>FigureFlow is an AI SAAS financial platform that empowers businesses by combining conversational AI (ask any question about your finances and get data-driven answers), forecasting tools to predict business performance, Insights, and smart reporting that simplifies financial operations. It also includes localised compliance features like Sweden Annual Report Generation.</p><p>The work shared in this portfolio is the version as of January, 2026. Any changes or updates to development and branding are post-hand-off implementations.</p>",
+ "links": [],
+ "showcase": [],
+ "overview": [
+  {
+   "heading": "The challenge",
+   "html": "<p>Financial data is scattered across too many tools, leaving leaders without a clear, up-to-date picture, while pulling it together is time-consuming, error-prone, wastes teams’ time on repetitive admin work, and is made worse by financial tools that are visually dense and designed only for experts.</p>"
+  },
+  {
+   "heading": "The solution",
+   "html": "<p>All your key numbers live in one place, with always-up-to-date insights and forecasts, automatically generated reports, clear explanations of what the numbers mean, and instant answers to finance questions in plain language.</p>"
+  },
+  {
+   "heading": "The model",
+   "html": "<p>Figureflow lets businesses and users onboard to the platform and plug in their systems, such as ERPs, banking systems, or relevant files, to feed data into Figureflow and work in a bidirectional manner.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Product Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>The product experience for Figureflow is a continuous development and refinement. User feedback, feature requests, market expectations, and product improvements all inform the design decisions.</p><h3>Modules</h3><p>The app consists of the following modules:</p><ul><li>Onboarding</li><li>Dashboard</li><li>Insights</li><li>Forecasting</li><li>Reports</li><li>AI Query</li><li>Data Sources</li><li>Notifications</li><li>Help &amp; Support</li><li>Settings</li></ul><p>Each of these modules will be reviewed in this body of work, accompanied by a brief explanation of their different sections and functions.</p><h3>Onboarding</h3><p>The onboarding experience is designed to feel guided and \"easy\". Sections includes:</p><ul><li>Sign-in/Sign-up pages</li><li>Business profile setup for first time users or users that have just signed up</li><li>Billing</li></ul>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "r9d1c73ln2OpMTGBU3zST2SaY.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "72hApK9EKyodJ0dbjIft9cORmRg.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "88R45tUBSxjh4ihqnYiQjZwkks.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "40SajKt96GqrVKu4m4F7sLjwLfM.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Dashboard</h3><p>The Dashboard is designed to answer one core question immediately: \"How healthy is my business right now?\"</p><p>Instead of overwhelming users with raw accounting data, it surfaces what matters most — financial health, key metrics, forecasts, and risks in a structured and explainable way.</p><h4>Financial Health Summary</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "ZFabjmvuBbY3clN31UybHsIrWso.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>At the top, users can switch between:</p><ul><li>General</li><li>Profit &amp; Loss</li><li>Balance Sheet</li><li>Cash Flow</li></ul><p>The “General” view translates financial data into a readable executive summary. Instead of numbers alone, users get context:</p><p>Revenue performance, expense behavior, liquidity position, and overall stability explained in plain language. This reduces reliance on accounting knowledge and increases clarity.</p><h4>KPI Overview</h4><p>A focused 4-KPI strip highlights:</p><ul><li>Cash Runway</li><li>Burn Rate</li><li>Gross Margin</li><li>Net Cash Flow</li></ul><p>This can also be expanded by adding more KPIs to highlight. Users can also click on each KPIs for a detailed overview which then leads to the insights section.</p><h4>Forecast Snapshot</h4><p>The Forecast section combines:</p><ul><li>A visual projection graph</li><li>An AI-generated summary</li></ul><p>Users see expected revenue trends, cost behavior, and net income outlook alongside the reasoning behind those projections.</p><p>This shifts the product from not only reporting the past to present but also preparing for the future.</p><h4>AI Assistant/AI Query</h4><p>The right-side assistant and the AI Query section of the app makes finance conversational. This section is readily available across different sections of the app</p><p>Users can ask:</p><ul><li>Revenue trend questions</li><li>Margin comparisons</li><li>Working capital checks, and alot more based on their data.</li></ul><p>It removes friction from financial exploration and makes insights conversational and accessible in natural language.</p><h4>System View/Section</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "N01kpJ7R8LSCH2AEAnwtsVHOmCo.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Switching to “System” changes the focus from analysis to management.</p><p>Users can:</p><ul><li>Manage data sources</li><li>Resume reports</li><li>Monitor alerts</li><li>Switch organizations</li></ul><p>This keeps financial insight and operational control clearly separated.</p><h4>The Design Intent for this Dashboard</h4><p>Figureflow Dashboard can be considered  a decision surface built for businesses and it balances three layers :</p><ul><li>What happened</li><li>Why it happened</li><li>What might happen next</li></ul><h3>Insights Module</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "2IY1LkzDZ35OIXNS4qx5sAlC7k.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>The Figureflow insights module moves beyond reporting to interpretation, it also highlights whats needs attention and why. Generally it turns Financial Data into actionable signals.</p><p>The Insights module is divided into 5 core sections:</p><ul><li><strong>Liquidity</strong></li><li><strong>Efficiency</strong></li><li><strong>Profitability</strong></li><li><strong>Solvency</strong></li><li>And the Alert panel</li></ul><p>Each category displays the key metrics relevant to that financial dimension.</p><p>For example:</p><ul><li>Liquidity focuses on cash flow, runway, working capital, etc</li><li>Efficiency focuses on burn rate, payable cycles, operational ratios, etc.</li><li>Profitability focuses on margins, net income, EBITDA. etc</li><li>Solvency focuses on long-term stability and financial leverage.</li></ul><h4>Detailed KPI View</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "V5qYMTaKjrC5Se8mBsTJKgW8ss.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "kCvBNQ2kWooFwgRPZeM07i1FeI.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Each KPI can be expanded into a detailed view. Users can switch between:</p><ul><li>Overview (visual trend)</li><li>Data Table (monthly breakdown)</li></ul><p>The Overview shows:</p><ul><li>Historical performance</li><li>Projected values</li><li>Variance from previous month</li></ul><p>The Data Table provides full transparency for finance teams who want exact figures.</p><p>Below both views, an AI summary and on the right side Alerts panel and configuration.</p><h4>Alerts panel &  Configuration</h4><p>The alerts are grouped by category based on the financial data, and each alert shows:</p><ul><li>Severity (warning/critical)</li><li>Threshold Comparison</li><li>Time context</li><li>Quick \"Review\" Action</li></ul><p>This makes the system proactive rather than reactive. As users don’t have to discover problems themselves.</p><p>Thresholds for these alerts also exist; they allow users to:</p><ul><li>Adjust alert limits</li><li>Toggle warnings on/off</li><li>Customize thresholds per metric</li></ul>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "BfCbwUnhT8WciJHxs1YU10e3aDg.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Actual examples include setting minimum cash runway, defining acceptable burn rate, or adjusting current ratio targets.  This supports different business models. A startup and a mature company shouldn't share the same risk tolerance.</p><h4>Alert Deep Dive</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "kJC4etxKpllaahmXLNubTjRJf4.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>When a user opens an alert the system provides:</p><ul><li>Executive summary</li><li>Root causes</li><li>Contributing factors</li><li>Impact assessment (financial, operational, strategic)</li><li>Risk level &amp; timeline</li><li>Recommended actions</li></ul><p>This transforms alerts from simple warnings into structured decision briefs.</p><h3>Forecasting</h3><p>Forecasting is where Figureflow moves from showing what happened to predicting what's next. Users build financial models inside the platform using their real connected data — no exporting to Excel, no disconnected spreadsheets.</p><h4>Model Overview</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "47RkUhbm20J9k6pJR1P0ygQ3vg.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Selecting one indicator (e.g., Revenue) isolates it on the chart with tooltips showing exact values and year-over-year change. The summary adapts to focus on that metric's trajectory and risks.</p><p>Users can also compare two models side by side. The chart overlays both on one timeline, and the AI generates a summary explaining where they diverge and why.</p><h4>Single Metric & Model comparison</h4><p>The forecasting home screen shows all models as tabs, each with a version number. One model is marked as the <strong>Master Model</strong> — the active forecast the business runs on.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "3sP3bhg0kpEPAhlA8Gqyz4NnsDg.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "S5PFdsKiLjtsdonUU3D1MlUbOI.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Users filter by financial indicators (Revenue, Operating Expenses, etc.) and the chart updates to show actuals alongside projections. Forecast years are styled in purple so the line between real data and projections is always clear. Below the chart, the AI writes a plain-language summary of the trends and drivers, and users can ask follow-up questions from a prompt input beneath it.</p><p><strong>Assumptions Panel</strong> — Breaks down the model's key drivers on the right: Expense growth, Revenue trajectory, and Runway estimate. Keeps the \"why\" behind the forecast always visible.</p><p><strong>Forecasting Assistant</strong> — A dedicated AI chat with suggested prompts like \"Extend runway to 12 months\" or \"Break even by 2026.\" Users describe a goal, and the assistant adjusts the model accordingly.</p><h4>Direct Editor</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "LqSjwvloWkfdlKlLAj0gqHvLr64.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>The spreadsheet-style interface where users edit actual numbers, organized by Income Statement, Balance Sheet, and Cashflow Statement. Columns are split into <strong>Actual</strong> (historical) and <strong>Forecast</strong> (projected, in purple). Users click any cell to edit, with clear labels showing exactly what's being changed.</p><p>Top tools include an <strong>Indicator Guide</strong> (explains what each item means) and <strong>Set Budget</strong> (define targets the model tracks against).</p><h4>AI Chat & Version Control</h4><p>Every save creates a new version with a change log (e.g., \"Price Change updated to 6% → 23 cells recalculated\"). Users can switch versions or undo.</p><p>After each edit, the AI responds with context — how the change affects break-even, cash flow, or margins. A prompt input lets users ask questions or request adjustments without touching cells. It's a spreadsheet that talks back.</p><h3>Other sections</h3><h4>Reports</h4><p>Reports lets users generate professional, board-ready documents in minutes. Annual reports, investor updates, and board decks, all auto-filled with live data from the platform. Templates are customizable, always reflect the latest numbers, and can be shared or exported securely.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "HjoAQSud5E76t1imEVAnYUptdnM.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "1e5EuUuee3GUU795gwaOIwcTqHk.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h4>Data Sources</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "dKbEPCPA15jUKLbL8sUnEhNSNY8.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "yvieFtEqZTU2CeNnOJfQyjbDYs4.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>This is where users connect their systems to Figureflow. ERPs, banking platforms, accounting tools, or uploaded files. Once connected, data flows in automatically and stays in sync, so every insight, forecast, and report is built on real, up-to-date numbers.</p><h4>Notifications</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "ndmtMXeUcHYoSFjaidkUJPzXU.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Keeps users informed on what matters. Budget thresholds, forecast changes, report completions, or anything that needs attention. Notifications surface important financial events without overwhelming the user.</p><h4>Settings</h4><p>Where users manage their account. Profile details, team access and permissions, and billing. For businesses with multiple users, this is also where roles are configured to control who can view, edit, or manage different parts of the platform.</p><h4>Help & Support</h4><p>A self-serve resource hub with FAQs, how-to videos, and direct access to the support team. Designed to help users get unstuck quickly without leaving the platform</p>"
+    }
+   ],
+   "anchor": "product-design"
+  },
+  {
+   "title": "Marketing Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>Crafted motion assets, social media graphics, and ad creatives to support product launches and drive brand awareness across channels.</p><h3>Motion</h3><h4>Product Launch Video</h4>"
+    },
+    {
+     "type": "video",
+     "file": "zvhMsGWLCQCo4Q3OlL9MIcs5qqI.mp4"
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Statics and Ad designs</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "OSqvmAcxPWrEgWqGNZRgge0YQRY.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "QTK0AC90fCDjrwOpH9aQu5Fmh0.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "fQXdPjViGWzyEZ4QKK5lWsskszg.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "ZVMBaaEVTx71HJGy9Hgp9xW8gqQ.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "E1JzcJKrOfpkGFSwzDYGMrUyqos.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "6vWtn27Lssrr1e7cMubqYkuTWAw.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "marketing-design"
+  },
+  {
+   "title": "Website Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>The goal of the website design was to introduce FigureFlow to the market with a modern, trustworthy, and product-driven presence. It needed to highlight who it serves (Founders, CEOs, Finance Managers &amp; Teams), communicate its solutions, and visually connect the brand with the product experience through motion and storytelling.</p><h3>Web Motion</h3>"
+    },
+    {
+     "type": "video",
+     "file": "6SwJnadfzBoLaO1uzPtDLXQU.mp4"
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Main Landing Page</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "hpJuJxkZnO9ipbiVkR8pgKPuSs.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Annual Report Landing Page</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "5mHoKkWdq4b3yKowgpXQ14OO0s.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "website-design"
+  },
+  {
+   "title": "Brand Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>Figureflow needed a brand that feels credible and enterprise-ready while remaining accessible to non-finance founders, and that can scale seamlessly across product UI, dashboards, marketing, and investor-facing materials balancing approachability with authority.</p><h3>Strategy</h3><p>Figureflow positions itself as a decision-making partner rather than just a dashboard, an intelligent guide that explains why numbers matter while delivering a modern CFO experience for startups and growing businesses.</p><p>Think about \"Financial Clarity, without Confusion\"</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "NnOnuUk3njE0faGRRQuEuNObhmw.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<p>Brand Personality is centered around the following:</p><p><strong>Clarity</strong>: No noise or no unnecessary decoration<br><strong>Intelligence</strong>: Insight-driven by AI<br><strong>Calmness</strong>: Reduces anxiety around finances<br><strong>Trust</strong>: Feels secure and reliable<br><strong>Forward-looking</strong> : Built for planning and not just reporting</p><h3>Visual Identity Direction</h3><h4>Logo Concept</h4><p>The early stage of this logo work began with a logo case study, which the Figureflow team approved for production; this also marked the first stage of the project's practical deliverables. You can view it here before proceeding.</p><p>The Figureflow logo is built around the idea of movement and progression, numbers flowing into insights featuring a modular, balanced geometry that works seamlessly as both a wordmark and an icon, and is optimised for dashboards, app icons, and marketing use.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "IC7HAwbjrvJR8pZi5zyJL7qRBQ.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "HMxi2JukELtPhRITHBsUQwgVsME.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "hbLdEM30km5KGDiAZy7fvU0Qmyw.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "MCrrM0snYk5j7kRRWVp3EOOzG5o.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h4>Color System</h4><p>Figureflow’s color system is built around a focused primary palette of purple and shades of red, supported by neutral black and white for balance and clarity.</p><p>Purple represents intelligence, analysis, and long-term thinking, while red is used deliberately to surface key actions, changes, and critical financial signals. Controlled tonal ranges and gradient variations allow the colors to scale across UI states, data visualization, and brand applications.</p><p>The system is designed to be expressive and ensure consistency across product, marketing, and brand touchpoints.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "WrztPB8lhjT2re7NC7U8beF2DT0.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "8R5bhDfYvNEIveTXXSA7Q7rh0.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h4>Typography</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "0jeU0WnmtOpQKHrWhVY8TETY.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h4>Brand Pattern</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "zhvACXphhD6twJChQrtEqC98xw.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h4>Imagery</h4>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "bks5jF4C3FLOZnoOvCn4qARms.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h4>Application and Use cases</h4><p>The identity system scales across:<br>- Web app dashboards<br>- Website<br>- Social media, motion and launch assets<br>- Pitch decks<br>- Financial reports</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "DcDKXV3WHMXSWATbZCFdzm2lbnY.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "3MkbLJWFNIGzWViXIfsaT8LLM.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "YWy3DL35EFxDYpaeHyaMeScrih0.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "L61oJz52WDqo3moHAKjnW8G0.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "OuznhE27Upjdgw9lGthZpZc.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "0wnTydjGYLx3WKQRf2UP5vRiCc.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "KEYgAKjAwdQ37GcBLTXXYd8gSAM.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "iOJdnh8EpP83onqT5QPo6sNRUU.webp",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "PgPHRO0X9J9A90uesvEPHBMaQk.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "brand-design"
+  }
+ ],
+ "meta": {
+  "title": "Case Study: Figureflow - Daniel Adeeri's Portfolio",
+  "description": "AI-driven financial intelligence for modern businesses.. Product Design, Web Design, Branding & Marketing Design project by Daniel Adeeri"
+ }
+}
