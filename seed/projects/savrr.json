@@ -1,0 +1,233 @@
+{
+ "title": "Savrr 1.0",
+ "slug": "savrr",
+ "tagline": "Social savings & financial wellness app",
+ "client": "Savrr",
+ "category": "Product Design, No-code Web development, Branding & Marketing Design",
+ "role": "",
+ "date": "2026-01-05T12:00:00.000Z",
+ "websiteUrl": "https://www.instagram.com/savrrofficial",
+ "cover": "hopUTkP3W72XzDOItMLia5fwAw0.webp",
+ "logo": null,
+ "logoBackground": "#ffffff",
+ "summaryHtml": "<p>Savrr is a social personal finance management app designed for young adults. It helps you save smarter by setting goals, connecting with friends and family, and tracking progress together.</p><p>Savrr is a savings app built on a simple idea:<br>You save better when someone sees your progress. Invite your circle.<br>Share milestones, not money. Stay consistent without the pressure, the shame, or the oversharing. Because money is personal.</p><p>The work shared in this portfolio is the version as of January, 2026. Any changes or updates to development and branding are post-hand-off implementations.</p>",
+ "links": [],
+ "showcase": [],
+ "overview": [
+  {
+   "heading": "The challenge",
+   "html": "<p>Saving money isn't a math problem; it's a behaviour problem. Most people don't fail because they don't know what to do. They fail because no one sees the effort, and nothing keeps them going.</p><p>The goal gets set. The account gets opened. A few weeks later, it quietly fades. Savrr fixes that.</p>"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Product Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<h3>Modules</h3><p>The app consists of the following core modules:</p><ul><li>Onboarding</li><li>Dashboard</li><li>Circles</li><li>Goals</li><li>Quiz</li><li>Badges</li><li>Settings</li></ul><p>Each of these modules will be reviewed in this body of work, accompanied by a brief explanation of their different sections and functions.</p><h3>Onboarding</h3><p>Sign up, verify, connect a bank account through Plaid, and you're in. The flow explains why each step matters, why savings accounts work better than checking, what Plaid can and can't see, so trust is built before the first goal is ever set.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "WzvKkp9ZqBQbQwOkaj8tFvr28.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "VWNbs1VYBgFXx5dxznmNJ66Q5YU.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "uIFvixwblGQ9Qh1W77d3ftnrE.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Dashboard</h3><p>Your money, split into two honest numbers. Savrr Savings is money committed to goals, Non-Savrr Savings is everything still unassigned, and that one split turns a vague balance into a decision. Below it sits goals on track, circle activity, and a daily tip: progress and pressure-free motivation in a single glance.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "5aZoL4MeEEipEIMTEbN1d6xjsw.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "7QGBsq3BZ5dHjxqnlPDSR6x4Hs.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Goals</h3><p>Goal creation and management. Every goal knows where it stands. Ahead of Schedule, On Schedule, Catching Up, Behind Schedule. Each goal carries a target, a deadline, days remaining, and a next scheduled save, so drift is visible early instead of discovered late. Funds move between unassigned and committed in one action.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "7ERgaDoWqtY9hwVyO4wdnS8oJv0.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "069ej0X0JmU9JzgnmsOicVyE.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Circles</h3><p>Share milestones, not money. Invite people you trust by email or a single-use link. They see what you're saving for and how far along you are, never the amounts. Reactions and comments replace the guilt-based nudging that makes saving feel lonely. You also have access to circle member profile if they keep it public.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "RLGyFF5n7bxqd7FfbiiFkqPUzE.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "CjVpnlDRAFhJr874EAqmFU5PoOQ.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "u4VZLRAtiEQp22JC1oawac7ds9o.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Badges</h3><p>Proof that the effort happened. Starter, Builder, Planner, Saver, Achiever, Master Saver: six milestones tied to real behaviour. Each locked badge shows exactly what's left to earn it, and unlocked ones are shareable. Consistency gets a receipt.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "VEnrl1TlDttd6xaJzyQ11WNcAKA.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "ZtHLyytsZ9jZV3U3cBH9xyi0vY.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "0N78vxnatHjw4NwRqiMZT7tPVs.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Settings</h3><p>Control over what your circle sees. Granular sharing toggles, notification control, bank and subscription management, and Savrr Learn, a library of how-to's, quick reads, and a financial literacy quiz that tunes daily tips to your level. Personal stays personal by default.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "80z64dtCaOJd6FmfaRs5Br6DjQ.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "tcHIPZr1qhxlovttXboI3cFvNg.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "YQDGysp1ztyG8k6i7rbPsKbM4g.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "product-design"
+  },
+  {
+   "title": "Website Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<h3>Landing page</h3>"
+    },
+    {
+     "type": "video",
+     "file": "9pLZppFDhVLqWRTpganS7ORc8.mp4"
+    }
+   ],
+   "anchor": "website-design"
+  },
+  {
+   "title": "Marketing Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<h3>Motion / Product launch video</h3>"
+    },
+    {
+     "type": "video",
+     "file": "loJaGFmD2Zl1b4alIkZx4Swi0.mp4"
+    },
+    {
+     "type": "richText",
+     "html": "<h3>After Effects implementation timeline</h3>"
+    },
+    {
+     "type": "video",
+     "file": "KKQPUAHvW05QEVeuQAk36YFUmww.mp4"
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Graphics</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "Mx40aFwVm7wgpKV1LL201lfLjDo.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "nXl4ySFCOvrFyJKVPS2lNWabk.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "P02uHShplYPObVeqtoeJCw.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "Qvi09vy63LXWpGTION0Ad11HNzY.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "marketing-design"
+  }
+ ],
+ "meta": {
+  "title": "Savrr 1.0 - Daniel Adeeri's Portfolio",
+  "description": "Social savings & financial wellness app. Product Design, No-code Web development, Branding & Marketing Design project by Daniel Adeeri"
+ }
+}

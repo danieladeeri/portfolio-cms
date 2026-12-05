@@ -1,0 +1,47 @@
+{
+ "testimonials": [
+  {
+   "name": "Antonio Bustamante",
+   "role": "Founder/CEO at bem",
+   "photo": "3wH9X5syGWlDsrGQEJZzQ6frQw.jpg",
+   "rating": 5,
+   "quote": "Daniel is a formidable designer, with good visual and aesthetic taste, and eager to collaborate. Very responsive to feedback and iterations. We'll work with him anytime we can."
+  },
+  {
+   "name": "Favour Ogazi",
+   "role": "Founder & Lead Consultant at FONO Agency",
+   "photo": "B8CdEsQ1M2lPRsiF5p4UnNxFyaU.png",
+   "rating": 5,
+   "quote": "Daniel is incredibly talented in translating ideas into visually stunning and cohesive brand identities. His ability to understand the unique needs of each client and deliver bespoke designs is truly remarkable. His work ethic is also something I am in awe of. He consistently goes above and beyond to ensure client satisfaction, and this makes him an invaluable asset to any team."
+  },
+  {
+   "name": "David Olasunmonu",
+   "role": "Founder/CEO Twenties Tribe",
+   "photo": "PGkYMdE3Zdx1fVlI9QhAiWw5UiQ.png",
+   "rating": 5,
+   "quote": "Daniel is a highly skilled product designer with an exceptional eye for detail and user experience. His creativity, problem-solving skills, and ability to translate ideas into intuitive designs make him a valuable asset to any team. He is collaborative, innovative, and always delivers high-quality work. Highly recommended!"
+  }
+ ],
+ "education": [
+  {
+   "title": "Machine Learning Foundations",
+   "institution": "Amazon Web Services",
+   "year": 2025
+  },
+  {
+   "title": "Introducing Generative AI with AWS",
+   "institution": "Udacity",
+   "year": 2025
+  },
+  {
+   "title": "Master of Information Technology (MIT)",
+   "institution": "University of Lagos",
+   "year": 2024
+  },
+  {
+   "title": "Project Management Professional (PMP)®",
+   "institution": "Project Management Institute",
+   "year": 2024
+  }
+ ]
+}

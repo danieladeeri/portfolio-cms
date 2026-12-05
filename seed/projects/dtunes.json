@@ -1,0 +1,296 @@
+{
+ "title": "Dtunes 2.0",
+ "slug": "dtunes",
+ "tagline": "Fintech solution for trading crypto and other digital assets",
+ "client": "Dtunes by Crand Technologies",
+ "category": "Product Design & Marketing Design",
+ "role": "",
+ "date": "2025-06-15T12:00:00.000Z",
+ "websiteUrl": "https://dtunes.ng",
+ "cover": "iI3YweYViW6byNEl8AeOQuepA.png",
+ "logo": "h2p1f3BC2HvzeCzmJPr24UtsYY.png",
+ "logoBackground": "#ffffff",
+ "summaryHtml": "<p>Dtunes is a digital asset exchange platform, enabling fast and secure transactions for cryptocurrency, gift cards, bill payments, and more.</p><p>For the 2.0 upgrade, I led and got hands-on for the complete redesign of the product’s experience across multiple touchpoints.</p><p>Dtunes is now Swapto and the work shared in this portfolio is the version as of June, 2025. Any changes or updates to development and branding are post-hand-off implementations.</p>",
+ "links": [
+  {
+   "label": "App Store",
+   "url": "https://apps.apple.com/ng/app/dtunes/id1603827120"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=ng.dtunes.app&hl=en"
+  }
+ ],
+ "showcase": [],
+ "overview": [],
+ "sections": [
+  {
+   "title": "Mobile App Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<h3>Onboarding Screens</h3><p>I incorporated clean, isometric illustrations for the splash screens and optimized the sign-up flow to make onboarding seamless, enabling users to get started in less than a minute.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "Z6F7yfnGtV1wFWqrqGaPy8tK1c.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "kPnbX1ltCF9a5KyqQhJpJLiWUW8.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "C45BTJ6Npl9HzuxYegSiEjby2c.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "Ftr7NMZpyBPtlxG3cEdUOhB2eis.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Home Screen</h3><p>The home screen presents the balance card, the app's core functionalities and a section for announcements.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "wmeC2Zxk5EWOYc8qrMtsgfes8eA.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Wallet Screen</h3><p>The wallet screen presents the balance card, the withdraw button and the transaction history, its details, plus a filter option.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "nsamYJ8Q9uOBEOJiNsILevLU.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Crypto Screen</h3><p>The crypto screen presents the crypto wallet, available assets and a deeper dive into each one of the assets. This module also houses some core functionalities of the app, which includes selling and depositing crypto.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "Z5BjZfJhKQUtubzlPujQ4XfdIfA.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Crypto Sell and Deposit</h3><p>The crypto sell flow presents a list of your currently available assets to choose from. The user is prompted to enter the amount they wish to sell; the system dynamically displays the equivalent value as input is provided. If a user selects the sell button from a specific crypto asset page, the 'selling' card is automatically populated with that asset.</p><p>The crypto deposit flow displays a list of tradeable assets available on the platform. Once an asset is selected, users choose a preferred network and are then provided with a QR code and wallet address for depositing.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "3EfMokRdopABl51zagvGZnkqnqc.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "lbpGTimo4UL7fkaRZA37LJHp9Ak.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "3QPbKS7xarscThuc49vDmGrnZHI.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Leaderboards & Reward Claim</h3><p>Crypto and Gift Card Leaderboard screen highlights the top three positions, and if the user is not among the first six, their position is fixed at the bottom of the display. (This arrangement can be dynamic depending on screen size.)</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "PWQu2nut30OxsEPM8ypiCAgoys.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "4LbOZwnQVbWU92YkrPUDqWLph88.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>KYC</h3><p>Three-tier KYC requirement screens; the upgrade button leads to the setup experience.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "9tmdrTfFuo59c3tFsQ8uRc9C7Do.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Settings & 2FA-Setup</h3><p>Three-tier KYC requirement screens; the upgrade button leads to the setup experience.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "fMMT1QTuLDwdbG69kpiXgWymkk0.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "PZu9MqM2kzjGvhb4s4jhpWhi5s.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Profile Image Update</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "3mZ3H3GpaxtlA9brEeJpWPWdTm4.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "wbhGn4nqCSp1KdO1JTLWI1lzM.png",
+       "size": "half",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Other screens</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "GeKcX3Qe9gq5S5NX96yTA4lSJ10.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "egYTmcLvgIwYcIga5qgs62ZR7Dw.png",
+       "size": "half",
+       "alt": ""
+      },
+      {
+       "file": "XBiFrxFhX51KXRhPXHPaplrHlKg.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "mobile-app-design"
+  },
+  {
+   "title": "Website Design",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>The website was redesigned with the following goal: to create a modern web experience that educates users, communicates Dtunes' core value propositions, and helps users trust the product to deliver results and solve their problems.</p><p><a href=\"https://dtunes.ng\"><strong>Live website</strong></a></p><h3>Design Playground</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "DELctLQfAsXxystc0IT7gKJL2I.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "website-design"
+  },
+  {
+   "title": "Ad & Social media campaign creatives",
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "g8qMTC62xa87uiJv6RcckhEIy0.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "ad-and-social-media-campaign-creatives"
+  },
+  {
+   "title": "Email and in-app banner designs",
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "uiLLnJYNlH1iC9sLRBYHjukHU.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "email-and-in-app-banner-designs"
+  },
+  {
+   "title": "Email Template Design",
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "REdbQQ7jHLnkDujxTvH2G5I1lfY.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "email-template-design"
+  }
+ ],
+ "meta": {
+  "title": "Dtunes 2.0 - Daniel Adeeri's Portfolio",
+  "description": "Fintech solution for trading crypto and other digital assets. Product Design & Marketing Design project by Daniel Adeeri"
+ }
+}

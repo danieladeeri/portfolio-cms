@@ -1,0 +1,348 @@
+{
+ "title": "Betzflip",
+ "slug": "betzflip",
+ "tagline": "Gaming and Sports community platform",
+ "client": "Betzflip for Klama.co",
+ "category": "Product Design & Brand Identity",
+ "role": "Brand and Product Designer",
+ "date": "2025-03-06T12:00:00.000Z",
+ "websiteUrl": "",
+ "cover": "Ldd3RunyLwOaGgfjOsrtMfUeks.webp",
+ "logo": "r59zXlagsor4AiU91Bg4E6GRpLY.png",
+ "logoBackground": "#0b0b0b",
+ "summaryHtml": "<p>BetzFlip is an AI-powered gaming and sports community platform. It features Strix AI for data-driven predictions, betting code conversion across platforms, and a social community where users can share, track, and engage with betting insights. It empowers creators to earn from subscribers by sharing insights based on their predictions.</p>",
+ "links": [],
+ "showcase": [
+  {
+   "file": "dmlnWJqNrrcmM0xeh46vnFjy4c.webp",
+   "size": "full",
+   "alt": "Video loop of Admin Dashboard and Landing Page hero section for Betzflip"
+  },
+  {
+   "file": "fYK6nRaLh9bLSqrGimfHBekPaN0.webp",
+   "size": "full",
+   "alt": "Brand identity assets"
+  }
+ ],
+ "overview": [],
+ "sections": [
+  {
+   "title": "Landing Page",
+   "blocks": [
+    {
+     "type": "embed",
+     "url": "https://player.vimeo.com/video/1070759476"
+    }
+   ],
+   "anchor": "landing-page"
+  },
+  {
+   "title": "Code Conversion and User Auth",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>User selects platform their converting from and to, then clicks the generate code button. while user isn't logged in yet it prompts user to login or create an accountssewe</p>"
+    },
+    {
+     "type": "embed",
+     "url": "https://player.vimeo.com/video/1070704896"
+    }
+   ],
+   "anchor": "code-conversion-and-user-auth"
+  },
+  {
+   "title": "About us page and Conversion history",
+   "blocks": [
+    {
+     "type": "embed",
+     "url": "https://player.vimeo.com/video/1070765539"
+    }
+   ],
+   "anchor": "about-us-page-and-conversion-history"
+  },
+  {
+   "title": "Profile Management",
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "eZRQZ1TppoIPdMZ38p7R7eMmlRg.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "profile-management"
+  },
+  {
+   "title": "The Admin Dashboard",
+   "blocks": [
+    {
+     "type": "richText",
+     "html": "<p>The goal of the Admin Dashboard is to design a solution to manage revenue, users, code conversions, AI conversations, staff, a comprehensive reporting system for finances. Modules are broken down into:</p><ul><li>Dashboard</li><li>Conversion Log</li><li>User Management</li><li>AI Prediction Log</li><li>Staff Management</li><li>Revenue</p><ul><li>Creators Finance</li><li>Charges and Commission</li></ul></li></ul><h3>Login Screen</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "xUeoRUtP9TWrCL5xuHxqNpRpwE.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Dashboard Landing</h3><p>Dashboard provides reports on parameters such as total users, total codes converted, codes posted on socials, Strix AI sessions. It also showcases a graphical trend of the conversions, codes posted, and AI sessions filtrable by category and calendar.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "7cnrqDKaJWcjXulGGukdeufIc.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Conversation Log</h3><p>Provides a table report of codes converted from and to, including their ID, time stamp, conversion status, and the user who initiated the conversions.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "JzQPd1xeajnQDOUTMlBeINpdPw.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>User Management</h3><p>The user management section displays a table of users, each with their ID, name, email, type of user, stats, and date joined. Administrators have the following authority: Suspend user , Deactivate/Activate User, Login as a user, Add credits to the user account.</p><p>When you select a specific user, it displays more information about that user; as shown in the image below, Strix conversations for that user are also tracked.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "on6KyqSEED56F3hIqWfhxOuPaVU.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>AI Prediction Log</h3><p>This section includes information about the Strix AI predictions, session ID, user who initiated, questions asked, and responses.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "MhggjHWxIvPHO6g9KJLftb4zME.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Staff Management</h3><p>The Betzflip staff is managed by the administrator in this section. Admin can create a new staff account, view all staff and additional information about a specific staff member, such as their status, change their status, and monitor staff login activity.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "DHGXDNmWBcZdE8e8Gd0lJzldA.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Revenue</h3><p>The section provides a comprehensive revenue report. Tracking the following parameters:</p><p>Total revenue on credits purchased, Total funds disbursed to creators, Total credits purchased, Revenue chart, Credit usage chart</p><p>Credit report log: which shows total credits purchased, credits used, and the credit usage activity (split between usage for subscribing to creators, code conversions, and strix conversation)</p><p>This section also has two subcategories, which include <strong>Creators Finance</strong> and <strong>Charges &amp; Commissions</strong>.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "uUafXPDtaECfCJth9XsCFEhRXQ.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Creator's Finance</h3><p>The Creator's Finance section tracks the following parameters:</p><p>Total number of creators, Total amount earned by creators, Amount to be disbursed to creators.</p><p>It also provides a table showcasing transaction logs with details of earnings for each creator and their subscriber count.</p>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "KxKDyAu50qSEu7pz1peZaMwE01I.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "type": "richText",
+     "html": "<h3>Charges &  Commissions</h3>"
+    },
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "uSmzoUZzqtZ3yFXs3QHSjJaoM.webp",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "the-admin-dashboard"
+  },
+  {
+   "title": "Brand Identity",
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "7FfkLJ8m9h6hUkd2ufhCFnYFKc.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "3EWxJYJH74tFCiDva3vwN0WAW4.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "LzFS3jbqXVOyV2CfipAKztlVEH8.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "Pq2OnfHNnxTiw8c3aNwUqr1LBoI.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "8387G74sTM4sj296wgEE0hE5Z0.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "nWGB0VMBomNXejpzupUFt6CK9yU.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "CkU58mFHMFI6NlRM1Sgeykjx54.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "mDrXKqEGf2yHX3aZSgQ3im1wQE.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "DfCk3MEwpd1NJDEN9RB3XdBWU.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "Ve0A9WRarf0vQsBV6qBUBW6urw.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "oFfEhv9l7fIX9XUvwpRoLGxenc.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "7N6kuyltvFAiea38xDQzpQbRzR4.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "ipI5SrInHrkl1dZofjskpPGOloM.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "79b79vcmb7hQkBEvhYkC5tYJAVI.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "VGXfvS8JBTw55Qtnb8dksd4v0.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "x8WZqBJAWkzbdo7gMPRYKoGgjI.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "hnkJPoRF3dyrsmjQ8L7qNnOxoo.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "l4YkXQo34EGTlzCTug5rbNOhQVg.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "ysOovXMSFtmkXfPU0wEHqbjNKc.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "gbiQ8bnafzfjWg0ioAwV3djJbk.png",
+       "size": "full",
+       "alt": ""
+      },
+      {
+       "file": "XuDwqdjiZ9PxXztGPtqh2fplc.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "brand-identity"
+  },
+  {
+   "title": "Email Template",
+   "blocks": [
+    {
+     "type": "gallery",
+     "items": [
+      {
+       "file": "vKgNjEkhM36s0Aow2QbpaIDbUY.png",
+       "size": "full",
+       "alt": ""
+      }
+     ]
+    }
+   ],
+   "anchor": "email-template"
+  }
+ ],
+ "meta": {
+  "title": "Betzflip - Daniel Adeeri's Portfolio",
+  "description": "Gaming and Sports community platform. Product Design & Brand Identity  project by Daniel Adeeri"
+ }
+}

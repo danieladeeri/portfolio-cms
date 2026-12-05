@@ -1,67 +1,145 @@
-# Payload Blank Template
+# Portfolio CMS
 
-This template comes configured with the bare minimum to get started on anything you need.
+Where the content for danieladeeri.com is managed: projects, articles,
+testimonials, education and media. Built with [Payload CMS](https://payloadcms.com) 3
+on Next.js, with Postgres for data (Supabase in production) and Supabase Storage for files.
 
-## Quick start
+The public site is the separate `portfolio` repository. It reads this app's API
+and is told to refresh whenever you publish.
 
-This template can be deployed directly from our Cloud hosting and it will setup MongoDB and cloud S3 object storage for media.
+## Run it locally
 
-## Quick Start - local setup
+You need Node 22 or newer, pnpm and Docker.
 
-To spin up this template locally, follow these steps:
+```bash
+pnpm install
+```
 
-### Clone
+```bash
+cp .env.example .env
+```
 
-After you click the `Deploy` button above, you'll want to have standalone copy of this repo on your machine. If you've already cloned this repo, skip to [Development](#development).
+Fill in `PAYLOAD_SECRET`, `REVALIDATE_SECRET` and `PREVIEW_SECRET` (any long random strings;
+the last two must match the portfolio's `.env.local`). Then start the database and the app:
 
-### Development
+```bash
+pnpm db:up
+```
 
-1. First [clone the repo](#clone) if you have not done so already
-2. `cd my-project && cp .env.example .env` to copy the example environment variables. You'll need to add the `MONGODB_URL` from your Cloud project to your `.env` if you want to use S3 storage and the MongoDB database that was created for you.
+```bash
+pnpm dev
+```
 
-3. `pnpm install && pnpm dev` to install dependencies and start the dev server
-4. open `http://localhost:3000` to open the app in your browser
+Open http://localhost:3001/admin. The first visit asks you to create your admin account.
 
-That's it! Changes made in `./src` will be reflected in your app. Follow the on-screen instructions to login and create your first admin user. Then check out [Production](#production) once you're ready to build and serve your app, and [Deployment](#deployment) when you're ready to go live.
+| Command | What it does |
+| --- | --- |
+| `pnpm dev` | Development server on port 3001 |
+| `pnpm build` / `pnpm start` | Production build / serve it |
+| `pnpm seed` | Import the content migrated from the old Framer site |
+| `pnpm generate:types` | Regenerate `src/payload-types.ts` after changing a collection |
+| `pnpm migrate:create` / `pnpm migrate` | Create / apply database migrations (production) |
+| `pnpm lint` | ESLint |
 
-#### Docker (Optional)
+## What you manage
 
-If you prefer to use Docker for local development instead of a local MongoDB instance, the provided docker-compose.yml file can be used.
+| Collection | Notes |
+| --- | --- |
+| Projects | Case studies. One fixed structure, described below. Drag `Order` to arrange the cards. |
+| Articles | Title, excerpt, thumbnail (list icon), optional cover image or cover video, body. |
+| Testimonials | The stories in the phone on the home page. |
+| Education | The "Education & Certs." rows on the home page. |
+| Media | Images and videos. Write alt text when you upload. |
 
-To do so, follow these steps:
+Projects and articles have drafts: **Save draft** keeps changes private,
+**Publish** makes them live and refreshes the site within a second or two.
+**Preview** opens the draft on the real site layout.
 
-- Modify the `MONGODB_URL` in your `.env` file to `mongodb://127.0.0.1/<dbname>`
-- Modify the `docker-compose.yml` file's `MONGODB_URL` to match the above `<dbname>`
-- Run `docker-compose up` to start the database, optionally pass `-d` to run in the background.
+### Every project follows the same structure
 
-## How it works
+1. **Basics**: title, tagline, client, category, optional "My role", date, website, cover, logo.
+2. **Summary**: the intro under the title.
+3. **Links** (optional): App Store, Google Play, etc.
+4. **Showcase** (optional): images right under the intro.
+5. **Overview** (optional): short titled blocks such as "The challenge".
+6. **Sections**: each has a title and any mix of Text, Images, Video and Vimeo/YouTube blocks.
+   The "Project Activities" contents list on the page is built from the section titles automatically.
 
-The Payload config is tailored specifically to the needs of most websites. It is pre-configured in the following ways:
+Inside section text, use Heading 3 for sub-headings and Heading 4 below that.
+Images are "Full width" or "Half width" (two per row); sizes and corners are the same on every project.
 
-### Collections
+### Link preview images
 
-See the [Collections](https://payloadcms.com/docs/configuration/collections) docs for details on how to extend this functionality.
+Each project and article has its own. In the **SEO** tab, "Link preview image"
+is what WhatsApp, LinkedIn, X and iMessage show. Left empty, the entry's own
+cover is used. If the cover is animated, upload a still (1200 × 630) there.
 
-- #### Users (Authentication)
+## Importing the old content
 
-  Users are auth-enabled collections that have access to the admin panel.
+`pnpm seed` loads everything in `./seed` (5 projects, 12 articles, 3 testimonials,
+4 education rows, about 200 media files). It is safe to re-run: existing entries are
+updated, not duplicated.
 
-  For additional help, see the official [Auth Example](https://github.com/payloadcms/payload/tree/3.x/examples/auth) or the [Authentication](https://payloadcms.com/docs/authentication/overview#authentication-overview) docs.
+Media files are read from `./seed/media`. That folder is not in git (123 MB).
+Anything missing is downloaded from its original Framer address listed in
+`seed/media-sources.json`, **which stops working once the Framer site is taken
+down**. Keep a copy of `seed/media`, or run the production import before cancelling Framer.
 
-- #### Media
+## Production setup
 
-  This is the uploads enabled collection. It features pre-configured sizes, focal point and manual resizing to help you manage your pictures.
+### 1. Supabase (database + file storage)
 
-### Docker
+1. Create a Supabase project.
+2. **Database**: Project Settings → Database → Connection string → "Session pooler".
+   That string is `DATABASE_URL`.
+3. **Storage**: create a bucket named `media` and make it **public**.
+   Storage → S3 Connection → enable it and create an access key. That gives
+   `S3_ENDPOINT`, `S3_REGION`, `S3_ACCESS_KEY_ID` and `S3_SECRET_ACCESS_KEY`; `S3_BUCKET=media`.
+4. Set `S3_PUBLIC_URL=https://<project-ref>.supabase.co/storage/v1/object/public/media`
+   so images load straight from storage.
 
-Alternatively, you can use [Docker](https://www.docker.com) to spin up this template locally. To do so, follow these steps:
+### 2. Create the tables and import the content
 
-1. Follow [steps 1 and 2 from above](#development), the docker-compose file will automatically use the `.env` file in your project root
-1. Next run `docker-compose up`
-1. Follow [steps 4 and 5 from above](#development) to login and create your first admin user
+With the production values in your local `.env`:
 
-That's it! The Docker instance will help you get up and running quickly while also standardizing the development environment across your teams.
+```bash
+pnpm migrate:create initial
+```
 
-## Questions
+```bash
+pnpm migrate
+```
 
-If you have any issues or questions, reach out to us on [Discord](https://discord.com/invite/payload) or start a [GitHub discussion](https://github.com/payloadcms/payload/discussions).
+```bash
+pnpm seed
+```
+
+Commit the generated `src/migrations` folder. After any later change to a
+collection, run `pnpm migrate:create <name>` again and commit it; `pnpm migrate`
+applies it.
+
+### 3. Host the app
+
+Any Node host works (Vercel, Railway, Render, Fly). Set every variable from
+`.env.example`, with `NEXT_PUBLIC_SERVER_URL` set to the CMS's own address
+(for example `https://cms.danieladeeri.com`) and `PORTFOLIO_URL` set to the
+portfolio's address. Build with `pnpm build`, start with `pnpm start`.
+Then open `/admin` and create your account.
+
+## How it connects to the portfolio
+
+- The portfolio reads `GET /api/<collection>`. Only published entries are public.
+- On publish/unpublish/delete, `src/hooks/revalidate.ts` calls the portfolio's
+  `/api/revalidate` with `REVALIDATE_SECRET`.
+- Drafts are readable only with the `PREVIEW_SECRET` header, which the
+  portfolio's preview page sends.
+
+## Where things are
+
+```
+src/collections   Projects, Articles, Testimonials, Education, Media, Users
+src/blocks        the blocks allowed inside a project section
+src/hooks         publish → refresh the portfolio
+src/seed          the import script
+seed/             the migrated content as JSON (media files are kept out of git)
+```

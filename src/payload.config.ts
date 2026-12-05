@@ -1,24 +1,57 @@
 import { postgresAdapter } from '@payloadcms/db-postgres'
+import { seoPlugin } from '@payloadcms/plugin-seo'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import { s3Storage } from '@payloadcms/storage-s3'
 import path from 'path'
-import { buildConfig } from 'payload'
+import { buildConfig, type Field } from 'payload'
+import sharpLib from 'sharp'
 import { fileURLToPath } from 'url'
-import sharp from 'sharp'
 
-import { Users } from './collections/Users'
+import { Articles } from './collections/Articles'
+import { Education } from './collections/Education'
 import { Media } from './collections/Media'
+import { Projects } from './collections/Projects'
+import { Testimonials } from './collections/Testimonials'
+import { Users } from './collections/Users'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
+const portfolioUrl = (process.env.PORTFOLIO_URL || 'http://localhost:3000').replace(/\/$/, '')
+
+// Media goes to S3-compatible storage (Supabase Storage) when configured,
+// otherwise to the local ./media folder (development).
+/**
+ * Long animated covers exceed sharp's default pixel budget, so the limit is
+ * lifted for everything Payload opens (uploads are admin-only).
+ */
+const sharp = Object.assign(
+  ((input?: Parameters<typeof sharpLib>[0], options?: Parameters<typeof sharpLib>[1]) =>
+    sharpLib(input, { limitInputPixels: false, ...options })) as typeof sharpLib,
+  sharpLib,
+)
+
+const useS3 = Boolean(process.env.S3_BUCKET)
+const publicMediaUrl = (process.env.S3_PUBLIC_URL || '').replace(/\/$/, '')
+
 export default buildConfig({
+  serverURL: process.env.NEXT_PUBLIC_SERVER_URL || undefined,
   admin: {
     user: Users.slug,
     importMap: {
       baseDir: path.resolve(dirname),
     },
+    meta: { titleSuffix: ' · Portfolio CMS' },
+    livePreview: {
+      breakpoints: [
+        { label: 'Mobile', name: 'mobile', width: 390, height: 844 },
+        { label: 'Desktop', name: 'desktop', width: 1440, height: 900 },
+      ],
+    },
   },
-  collections: [Users, Media],
+  collections: [Projects, Articles, Media, Testimonials, Education, Users],
+  cors: [portfolioUrl],
+  csrf: [portfolioUrl],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {
@@ -30,5 +63,58 @@ export default buildConfig({
     },
   }),
   sharp,
-  plugins: [],
+  plugins: [
+    seoPlugin({
+      collections: ['projects', 'articles'],
+      uploadsCollection: 'media',
+      tabbedUI: true,
+      generateTitle: ({ doc, collectionSlug }) =>
+        collectionSlug === 'articles'
+          ? `${doc?.title ?? ''} - Articles by Daniel Adeeri`
+          : `${doc?.title ?? ''} - Daniel Adeeri's Portfolio`,
+      generateDescription: ({ doc, collectionSlug }) =>
+        (collectionSlug === 'articles' ? doc?.excerpt : doc?.tagline) ?? '',
+      generateURL: ({ doc, collectionSlug }) => `${portfolioUrl}/${collectionSlug}/${doc?.slug ?? ''}`,
+      // Each project and article has its own link-preview image.
+      fields: ({ defaultFields }) =>
+        defaultFields.map((field): Field => {
+          if (field.type !== 'upload' || field.name !== 'image') return field
+          return {
+            ...field,
+            label: 'Link preview image',
+            admin: {
+              ...field.admin,
+              description:
+                "Shown when this page is shared (WhatsApp, LinkedIn, X, iMessage…). Best at 1200 × 630. Leave empty to use this entry's own cover. If the cover is animated, upload a still image here.",
+            },
+          } as Field
+        }),
+    }),
+    ...(useS3
+      ? [
+          s3Storage({
+            collections: {
+              media: publicMediaUrl
+                ? {
+                    // public bucket: link files directly instead of proxying them through the CMS
+                    disablePayloadAccessControl: true,
+                    generateFileURL: ({ filename, prefix }) =>
+                      [publicMediaUrl, prefix, encodeURIComponent(filename)].filter(Boolean).join('/'),
+                  }
+                : true,
+            },
+            bucket: process.env.S3_BUCKET as string,
+            config: {
+              endpoint: process.env.S3_ENDPOINT,
+              region: process.env.S3_REGION || 'us-east-1',
+              forcePathStyle: true,
+              credentials: {
+                accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
+                secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+              },
+            },
+          }),
+        ]
+      : []),
+  ],
 })
