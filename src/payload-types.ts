@@ -231,7 +231,7 @@ export interface Project {
     | {
         title: string;
         /**
-         * Link target (#anchor). Generated from the title when left blank.
+         * Link target (#anchor). Generated from the title when left blank. Changing it breaks links already shared to this section.
          */
         anchor?: string | null;
         content: (
@@ -417,6 +417,10 @@ export interface Testimonial {
    * Lower numbers appear first.
    */
   order?: number | null;
+  /**
+   * Takes this review off the website but keeps it here. Untick to show it again.
+   */
+  hideOnSite?: boolean | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -706,6 +710,7 @@ export interface TestimonialsSelect<T extends boolean = true> {
   photo?: T;
   rating?: T;
   order?: T;
+  hideOnSite?: T;
   updatedAt?: T;
   createdAt?: T;
 }

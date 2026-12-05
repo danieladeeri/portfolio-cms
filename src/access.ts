@@ -13,3 +13,9 @@ export const publishedOrPreview: Access = ({ req }) => {
   if (secret && req.headers.get('x-preview-secret') === secret) return true
   return { _status: { equals: 'published' } }
 }
+
+/** Public visitors only see entries that aren't marked "Hide on the site"; editors see everything. */
+export const visibleOrEditor: Access = ({ req }) => {
+  if (req.user) return true
+  return { hideOnSite: { not_equals: true } }
+}

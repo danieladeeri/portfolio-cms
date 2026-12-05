@@ -1,13 +1,13 @@
 import type { CollectionConfig } from 'payload'
 
-import { isLoggedIn } from '../access'
+import { isLoggedIn, visibleOrEditor } from '../access'
 import { revalidateAfterChange, revalidateAfterDelete } from '../hooks/revalidate'
 
 export const Testimonials: CollectionConfig = {
   slug: 'testimonials',
   labels: { singular: 'Testimonial', plural: 'Testimonials' },
-  admin: { useAsTitle: 'name', defaultColumns: ['name', 'role', 'order'], group: 'Home page' },
-  access: { read: () => true, create: isLoggedIn, update: isLoggedIn, delete: isLoggedIn },
+  admin: { useAsTitle: 'name', defaultColumns: ['name', 'role', 'order', 'hideOnSite'], group: 'Home page' },
+  access: { read: visibleOrEditor, create: isLoggedIn, update: isLoggedIn, delete: isLoggedIn },
   defaultSort: 'order',
   hooks: {
     afterChange: [revalidateAfterChange('testimonials')],
@@ -31,5 +31,15 @@ export const Testimonials: CollectionConfig = {
     },
     { name: 'rating', type: 'number', min: 1, max: 5, defaultValue: 5, required: true },
     { name: 'order', type: 'number', defaultValue: 100, admin: { position: 'sidebar', description: 'Lower numbers appear first.' } },
+    {
+      name: 'hideOnSite',
+      label: 'Hide on the site',
+      type: 'checkbox',
+      defaultValue: false,
+      admin: {
+        position: 'sidebar',
+        description: 'Takes this review off the website but keeps it here. Untick to show it again.',
+      },
+    },
   ],
 }
