@@ -38,7 +38,8 @@ Open http://localhost:3001/admin. The first visit asks you to create your admin 
 | `pnpm build` / `pnpm start` | Production build / serve it |
 | `pnpm seed` | Import the content migrated from the old Framer site |
 | `pnpm generate:types` | Regenerate `src/payload-types.ts` after changing a collection |
-| `pnpm migrate:create` / `pnpm migrate` | Create / apply database migrations (production) |
+| `pnpm migrate:create <name>` | Record a change to a collection as a migration |
+| `pnpm prod:migrate` / `pnpm prod:seed` | Create the tables / import the content on the production database |
 | `pnpm lint` | ESLint |
 
 ## What you manage
@@ -80,51 +81,67 @@ cover is used. If the cover is animated, upload a still (1200 × 630) there.
 4 education rows, about 200 media files). It is safe to re-run: existing entries are
 updated, not duplicated.
 
-Media files are read from `./seed/media`. That folder is not in git (123 MB).
-Anything missing is downloaded from its original Framer address listed in
-`seed/media-sources.json`, **which stops working once the Framer site is taken
-down**. Keep a copy of `seed/media`, or run the production import before cancelling Framer.
+Media files are read from `./seed/media`, which is kept in this repository
+(about 200 files, 123 MB) as the backup of everything that was on the old Framer
+site. `seed/media-sources.json` records where each file originally came from;
+those addresses stop working once the Framer site is taken down, so the copies
+here are the ones that count.
 
 ## Production setup
+
+The local database has its tables kept in step automatically while you develop.
+A hosted database is only ever changed through the migrations in
+`src/migrations`, so nothing you run locally can alter it by accident.
 
 ### 1. Supabase (database + file storage)
 
 1. Create a Supabase project.
-2. **Database**: Project Settings → Database → Connection string → "Session pooler".
-   That string is `DATABASE_URL`.
+2. **Database**: Connect → Connection string → "Transaction pooler".
+   That string, with your database password filled in, is `DATABASE_URL`.
 3. **Storage**: create a bucket named `media` and make it **public**.
-   Storage → S3 Connection → enable it and create an access key. That gives
+   Storage → Settings → S3 Connection → enable it and create an access key. That gives
    `S3_ENDPOINT`, `S3_REGION`, `S3_ACCESS_KEY_ID` and `S3_SECRET_ACCESS_KEY`; `S3_BUCKET=media`.
 4. Set `S3_PUBLIC_URL=https://<project-ref>.supabase.co/storage/v1/object/public/media`
    so images load straight from storage.
 
+The free plan accepts files up to 50 MB each. The largest imported file is 19 MB.
+
 ### 2. Create the tables and import the content
 
-With the production values in your local `.env`:
+Copy `.env.example` to `.env.production.local` (git ignores it) and fill in the
+production values. The two commands below read that file, so your local `.env`
+stays as it is.
 
 ```bash
-pnpm migrate:create initial
+pnpm prod:migrate
 ```
 
 ```bash
-pnpm migrate
+pnpm prod:seed
 ```
 
-```bash
-pnpm seed
-```
+The first creates the tables. The second imports the content and uploads the
+media to the bucket (about a minute locally, longer over the network).
 
-Commit the generated `src/migrations` folder. After any later change to a
-collection, run `pnpm migrate:create <name>` again and commit it; `pnpm migrate`
-applies it.
+After any later change to a collection, run `pnpm migrate:create <name>` and
+commit the new file in `src/migrations`. It is applied on the next deploy.
 
-### 3. Host the app
+### 3. Host the app (Vercel)
 
-Any Node host works (Vercel, Railway, Render, Fly). Set every variable from
-`.env.example`, with `NEXT_PUBLIC_SERVER_URL` set to the CMS's own address
-(for example `https://cms.danieladeeri.com`) and `PORTFOLIO_URL` set to the
-portfolio's address. Build with `pnpm build`, start with `pnpm start`.
-Then open `/admin` and create your account.
+1. Import this repository into Vercel. `vercel.json` already sets the build to
+   `pnpm migrate && pnpm generate:importmap && pnpm build`,
+   so pending migrations are applied on every deploy.
+2. Add every variable from `.env.example` under Settings → Environment Variables:
+   - `NEXT_PUBLIC_SERVER_URL`: the CMS's own address, e.g. `https://cms.danieladeeri.com`
+   - `PORTFOLIO_URL`: the portfolio's address, e.g. `https://danieladeeri.com`
+   - `S3_CLIENT_UPLOADS=true`: Vercel refuses requests over about 4.5 MB, so the
+     browser sends uploads straight to storage instead of through the app.
+3. Deploy, open `/admin` and create your account.
+
+`seed/media` is listed in `.vercelignore`, so the backup is not part of the deployed app.
+
+Any other Node host (Railway, Render, Fly) works too: build with
+`pnpm migrate && pnpm build`, start with `pnpm start`, and leave `S3_CLIENT_UPLOADS` unset.
 
 ## How it connects to the portfolio
 
@@ -141,5 +158,6 @@ src/collections   Projects, Articles, Testimonials, Education, Media, Users
 src/blocks        the blocks allowed inside a project section
 src/hooks         publish → refresh the portfolio
 src/seed          the import script
-seed/             the migrated content as JSON (media files are kept out of git)
+src/migrations    database changes, applied on deploy
+seed/             the migrated content as JSON, plus the original media files
 ```

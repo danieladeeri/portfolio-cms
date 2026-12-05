@@ -1,0 +1,2 @@
+# The migrated media originals are only needed for `pnpm seed`, never at runtime.
+seed/media

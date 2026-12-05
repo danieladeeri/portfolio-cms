@@ -13,6 +13,8 @@
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start -p 3001",
     "seed": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/index.ts",
+    "prod:migrate": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload migrate",
+    "prod:seed": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/seed/index.ts",
     "db:up": "docker compose up -d",
     "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate",
     "migrate:create": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:create"

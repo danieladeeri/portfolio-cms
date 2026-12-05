@@ -49,5 +49,3 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 
-# migrated media originals (large); re-downloadable via seed/media-sources.json
-/seed/media

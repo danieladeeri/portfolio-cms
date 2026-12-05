@@ -32,6 +32,15 @@ const sharp = Object.assign(
 )
 
 const useS3 = Boolean(process.env.S3_BUCKET)
+// Hosts such as Vercel cap a request at about 4.5 MB, which is smaller than many
+// covers and videos. With this on, the browser sends files straight to storage.
+const clientUploads = process.env.S3_CLIENT_UPLOADS === 'true'
+
+// Only a local development database has schema changes pushed to it automatically.
+// A hosted database (Supabase) is changed through migrations and nothing else,
+// so pointing a dev server or the seed at it can never alter its tables.
+const databaseUrl = process.env.DATABASE_URL || ''
+const isLocalDatabase = /@(localhost|127\.0\.0\.1|\[::1\])[:/]/.test(databaseUrl)
 const publicMediaUrl = (process.env.S3_PUBLIC_URL || '').replace(/\/$/, '')
 
 export default buildConfig({
@@ -59,8 +68,10 @@ export default buildConfig({
   },
   db: postgresAdapter({
     pool: {
-      connectionString: process.env.DATABASE_URL || '',
+      connectionString: databaseUrl,
     },
+    push: isLocalDatabase,
+    migrationDir: path.resolve(dirname, 'migrations'),
   }),
   sharp,
   plugins: [
@@ -104,6 +115,7 @@ export default buildConfig({
                 : true,
             },
             bucket: process.env.S3_BUCKET as string,
+            clientUploads,
             config: {
               endpoint: process.env.S3_ENDPOINT,
               region: process.env.S3_REGION || 'us-east-1',
