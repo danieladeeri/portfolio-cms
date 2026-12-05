@@ -34,7 +34,7 @@
      "url": "https://player.vimeo.com/video/1070759476"
     }
    ],
-   "anchor": "landing-page"
+   "anchor": "landingpage"
   },
   {
    "title": "Code Conversion and User Auth",
@@ -48,7 +48,7 @@
      "url": "https://player.vimeo.com/video/1070704896"
     }
    ],
-   "anchor": "code-conversion-and-user-auth"
+   "anchor": "codeconversion"
   },
   {
    "title": "About us page and Conversion history",
@@ -58,7 +58,7 @@
      "url": "https://player.vimeo.com/video/1070765539"
     }
    ],
-   "anchor": "about-us-page-and-conversion-history"
+   "anchor": "about-us"
   },
   {
    "title": "Profile Management",
@@ -206,7 +206,7 @@
      ]
     }
    ],
-   "anchor": "the-admin-dashboard"
+   "anchor": "admindashboard"
   },
   {
    "title": "Brand Identity",
@@ -322,7 +322,7 @@
      ]
     }
    ],
-   "anchor": "brand-identity"
+   "anchor": "brandidentity"
   },
   {
    "title": "Email Template",
@@ -338,7 +338,7 @@
      ]
     }
    ],
-   "anchor": "email-template"
+   "anchor": "emailtemplate"
   }
  ],
  "meta": {

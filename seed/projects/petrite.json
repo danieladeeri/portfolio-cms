@@ -148,7 +148,7 @@
      ]
     }
    ],
-   "anchor": "brand-icon"
+   "anchor": "brandicon"
   },
   {
    "title": "Brand Pattern",
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "anchor": "brand-pattern"
+   "anchor": "brandpattern"
   },
   {
    "title": "Imagery",
@@ -221,7 +221,7 @@
      ]
     }
    ],
-   "anchor": "media-designs"
+   "anchor": "mediadesigns"
   },
   {
    "title": "Brand Collaterals",
@@ -272,7 +272,7 @@
      ]
     }
    ],
-   "anchor": "brand-collaterals"
+   "anchor": "brandcollaterals"
   }
  ],
  "meta": {

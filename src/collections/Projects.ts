@@ -197,7 +197,10 @@ export const Projects: CollectionConfig = {
                 {
                   name: 'anchor',
                   type: 'text',
-                  admin: { description: 'Link target (#anchor). Generated from the title when left blank.' },
+                  admin: {
+                    description:
+                      'Link target (#anchor). Generated from the title when left blank. Changing it breaks links already shared to this section.',
+                  },
                   hooks: {
                     beforeValidate: [
                       ({ value, siblingData }) =>
