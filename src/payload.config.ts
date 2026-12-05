@@ -101,32 +101,32 @@ export default buildConfig({
           } as Field
         }),
     }),
-    ...(useS3
-      ? [
-          s3Storage({
-            collections: {
-              media: publicMediaUrl
-                ? {
-                    // public bucket: link files directly instead of proxying them through the CMS
-                    disablePayloadAccessControl: true,
-                    generateFileURL: ({ filename, prefix }) =>
-                      [publicMediaUrl, prefix, encodeURIComponent(filename)].filter(Boolean).join('/'),
-                  }
-                : true,
-            },
-            bucket: process.env.S3_BUCKET as string,
-            clientUploads,
-            config: {
-              endpoint: process.env.S3_ENDPOINT,
-              region: process.env.S3_REGION || 'us-east-1',
-              forcePathStyle: true,
-              credentials: {
-                accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
-                secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
-              },
-            },
-          }),
-        ]
-      : []),
+    // Always registered so the media table has the same columns everywhere;
+    // it only takes over file storage when S3_BUCKET is set.
+    s3Storage({
+      enabled: useS3,
+      alwaysInsertFields: true,
+      collections: {
+        media: publicMediaUrl
+          ? {
+              // public bucket: link files directly instead of proxying them through the CMS
+              disablePayloadAccessControl: true,
+              generateFileURL: ({ filename, prefix }) =>
+                [publicMediaUrl, prefix, encodeURIComponent(filename)].filter(Boolean).join('/'),
+            }
+          : true,
+      },
+      bucket: process.env.S3_BUCKET || '',
+      clientUploads,
+      config: {
+        endpoint: process.env.S3_ENDPOINT,
+        region: process.env.S3_REGION || 'us-east-1',
+        forcePathStyle: true,
+        credentials: {
+          accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
+          secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+        },
+      },
+    }),
   ],
 })
