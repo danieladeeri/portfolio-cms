@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
-  "buildCommand": "pnpm migrate && pnpm generate:importmap && pnpm build"
+  "buildCommand": "pnpm migrate && pnpm generate:importmap && pnpm build",
+  "regions": [
+    "dub1"
+  ]
 }
