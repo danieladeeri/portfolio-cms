@@ -4,6 +4,11 @@
  *
  *   pnpm seed
  *
+ * To reload only some projects, and leave everything else alone, name them.
+ * Their pages on the site are refreshed straight away:
+ *
+ *   SEED_ONLY=figureflow,savrr pnpm seed
+ *
  * Safe to run more than once: media is matched by filename and documents by
  * slug, so a second run updates rather than duplicates.
  *
@@ -61,7 +66,9 @@ type SeedArticle = {
 
 const readJson = <T>(file: string): T => JSON.parse(fs.readFileSync(file, 'utf8')) as T
 const sources = readJson<Record<string, string>>(path.join(SEED_DIR, 'media-sources.json'))
-const ctx = { skipRevalidate: true }
+// A full seed skips telling the site about every document; reloading a few
+// projects (SEED_ONLY) lets the usual hook refresh their pages straight away.
+const ctx = { skipRevalidate: !process.env.SEED_ONLY }
 
 /** Reads width/height from an MP4's track header so the page can reserve space. */
 const mp4AspectRatio = (file: string): string | null => {
@@ -169,7 +176,11 @@ const run = async (): Promise<void> => {
 
   // ---------- projects ----------
   const projectFiles = ['figureflow', 'savrr', 'dtunes', 'petrite', 'betzflip']
+  const only = process.env.SEED_ONLY?.split(',').map((s) => s.trim()).filter(Boolean)
+  const unknown = only?.filter((name) => !projectFiles.includes(name)) ?? []
+  if (unknown.length) throw new Error(`SEED_ONLY names unknown projects: ${unknown.join(', ')}`)
   for (const [index, name] of projectFiles.entries()) {
+    if (only && !only.includes(name)) continue
     const p = readJson<SeedProject>(path.join(SEED_DIR, 'projects', `${name}.json`))
     const gallery = (items: GalleryItem[], context: string) =>
       Promise.all(
@@ -222,6 +233,10 @@ const run = async (): Promise<void> => {
       meta: { title: p.meta.title, description: p.meta.description || p.tagline, image: socialImageId },
       _status: 'published',
     })
+  }
+  if (only) {
+    payload.logger.info(`Seed complete: ${only.join(', ')} only.`)
+    process.exit(0)
   }
 
   // ---------- articles ----------
