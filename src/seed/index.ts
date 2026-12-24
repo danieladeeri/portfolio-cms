@@ -9,6 +9,11 @@
  *
  *   SEED_ONLY=figureflow,savrr pnpm seed
  *
+ * To add or reload only some articles, name their slugs. Projects and the
+ * home page collections are left alone:
+ *
+ *   SEED_ARTICLES=my-article-slug pnpm seed
+ *
  * Safe to run more than once: media is matched by filename and documents by
  * slug, so a second run updates rather than duplicates.
  *
@@ -68,7 +73,7 @@ const readJson = <T>(file: string): T => JSON.parse(fs.readFileSync(file, 'utf8'
 const sources = readJson<Record<string, string>>(path.join(SEED_DIR, 'media-sources.json'))
 // A full seed skips telling the site about every document; reloading a few
 // projects (SEED_ONLY) lets the usual hook refresh their pages straight away.
-const ctx = { skipRevalidate: !process.env.SEED_ONLY }
+const ctx = { skipRevalidate: !process.env.SEED_ONLY && !process.env.SEED_ARTICLES }
 
 /** Reads width/height from an MP4's track header so the page can reserve space. */
 const mp4AspectRatio = (file: string): string | null => {
@@ -176,7 +181,8 @@ const run = async (): Promise<void> => {
 
   // ---------- projects ----------
   const projectFiles = ['figureflow', 'savrr', 'dtunes', 'petrite', 'betzflip']
-  const only = process.env.SEED_ONLY?.split(',').map((s) => s.trim()).filter(Boolean)
+  const onlyArticles = process.env.SEED_ARTICLES?.split(',').map((s) => s.trim()).filter(Boolean)
+  const only = onlyArticles ? [] : process.env.SEED_ONLY?.split(',').map((s) => s.trim()).filter(Boolean)
   const unknown = only?.filter((name) => !projectFiles.includes(name)) ?? []
   if (unknown.length) throw new Error(`SEED_ONLY names unknown projects: ${unknown.join(', ')}`)
   for (const [index, name] of projectFiles.entries()) {
@@ -234,14 +240,18 @@ const run = async (): Promise<void> => {
       _status: 'published',
     })
   }
-  if (only) {
+  if (only && !onlyArticles) {
     payload.logger.info(`Seed complete: ${only.join(', ')} only.`)
     process.exit(0)
   }
 
   // ---------- articles ----------
   const articleDir = path.join(SEED_DIR, 'articles')
-  for (const file of fs.readdirSync(articleDir).filter((f) => f.endsWith('.json'))) {
+  const articleFiles = fs.readdirSync(articleDir).filter((f) => f.endsWith('.json'))
+  const missing = onlyArticles?.filter((slug) => !articleFiles.includes(`${slug}.json`)) ?? []
+  if (missing.length) throw new Error(`SEED_ARTICLES names unknown articles: ${missing.join(', ')}`)
+  for (const file of articleFiles) {
+    if (onlyArticles && !onlyArticles.includes(file.replace(/\.json$/, ''))) continue
     const a = readJson<SeedArticle>(path.join(articleDir, file))
     const thumbnail = await media(a.thumbnail, `${a.title} thumbnail`)
     const cover = a.cover ? await media(a.cover, a.coverAlt || a.title) : undefined
@@ -257,6 +267,11 @@ const run = async (): Promise<void> => {
       meta: { title: a.meta.title, description: a.meta.description || a.excerpt, image: cover ?? thumbnail },
       _status: 'published',
     })
+  }
+
+  if (onlyArticles) {
+    payload.logger.info(`Seed complete: ${mediaCache.size} media files referenced.`)
+    process.exit(0)
   }
 
   // ---------- home page collections ----------
