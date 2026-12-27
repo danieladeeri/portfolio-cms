@@ -286,6 +286,19 @@ export interface Project {
               blockName?: string | null;
               blockType: 'embed';
             }
+          | {
+              /**
+               * The demo component's name on the site, e.g. rostro-editor. Ask the developer for the list.
+               */
+              demo: string;
+              /**
+               * Optional line under the demo, e.g. what to try.
+               */
+              caption?: string | null;
+              id?: string | null;
+              blockName?: string | null;
+              blockType: 'interactive';
+            }
         )[];
         id?: string | null;
       }[]
@@ -635,6 +648,14 @@ export interface ProjectsSelect<T extends boolean = true> {
                 | {
                     url?: T;
                     aspectRatio?: T;
+                    id?: T;
+                    blockName?: T;
+                  };
+              interactive?:
+                | T
+                | {
+                    demo?: T;
+                    caption?: T;
                     id?: T;
                     blockName?: T;
                   };

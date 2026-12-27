@@ -92,4 +92,27 @@ export const EmbedBlock: Block = {
   ],
 }
 
-export const sectionBlocks: Block[] = [RichTextBlock, GalleryBlock, VideoBlock, EmbedBlock]
+/**
+ * A live, animated demo built as a React component on the site (not an image
+ * or video). The site looks the component up by its name; a name it doesn't
+ * know renders nothing, so a typo can't break the page.
+ */
+export const InteractiveBlock: Block = {
+  slug: 'interactive',
+  labels: { singular: 'Interactive demo', plural: 'Interactive demos' },
+  fields: [
+    {
+      name: 'demo',
+      type: 'text',
+      required: true,
+      admin: { description: 'The demo component\'s name on the site, e.g. rostro-editor. Ask the developer for the list.' },
+    },
+    {
+      name: 'caption',
+      type: 'text',
+      admin: { description: 'Optional line under the demo, e.g. what to try.' },
+    },
+  ],
+}
+
+export const sectionBlocks: Block[] = [RichTextBlock, GalleryBlock, VideoBlock, EmbedBlock, InteractiveBlock]

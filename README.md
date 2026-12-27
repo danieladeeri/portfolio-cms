@@ -77,7 +77,7 @@ cover is used. If the cover is animated, upload a still (1200 × 630) there.
 
 ## Importing the old content
 
-`pnpm seed` loads everything in `./seed` (5 projects, 12 articles, 3 testimonials,
+`pnpm seed` loads everything in `./seed` (7 projects, 13 articles, 3 testimonials,
 4 education rows, about 200 media files). It is safe to re-run: existing entries are
 updated, not duplicated.
 

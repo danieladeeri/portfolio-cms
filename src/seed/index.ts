@@ -37,6 +37,7 @@ type SeedBlock =
   | { type: 'gallery'; items: GalleryItem[] }
   | { type: 'video'; file: string }
   | { type: 'embed'; url: string }
+  | { type: 'interactive'; demo: string; caption?: string }
 type SeedProject = {
   title: string
   slug: string
@@ -55,6 +56,8 @@ type SeedProject = {
   overview: { heading: string; html: string }[]
   sections: { title: string; anchor: string; blocks: SeedBlock[] }[]
   meta: { title: string; description: string }
+  /** Card position; lower comes first. Defaults to the project's place in projectFiles × 10. */
+  order?: number
 }
 type SeedArticle = {
   title: string
@@ -180,7 +183,7 @@ const run = async (): Promise<void> => {
   const media = makeMedia(payload)
 
   // ---------- projects ----------
-  const projectFiles = ['figureflow', 'savrr', 'dtunes', 'petrite', 'betzflip']
+  const projectFiles = ['teloa', 'rostro', 'figureflow', 'savrr', 'dtunes', 'petrite', 'betzflip']
   const onlyArticles = process.env.SEED_ARTICLES?.split(',').map((s) => s.trim()).filter(Boolean)
   const only = onlyArticles ? [] : process.env.SEED_ONLY?.split(',').map((s) => s.trim()).filter(Boolean)
   const unknown = only?.filter((name) => !projectFiles.includes(name)) ?? []
@@ -209,6 +212,7 @@ const run = async (): Promise<void> => {
           const ratio = mp4AspectRatio(path.join(MEDIA_DIR, b.file))
           content.push({ blockType: 'video', video: id, aspectRatio: ratio || '16/9', controls: false })
         } else if (b.type === 'embed') content.push({ blockType: 'embed', url: b.url, aspectRatio: '16/9' })
+        else if (b.type === 'interactive') content.push({ blockType: 'interactive', demo: b.demo, caption: b.caption })
       }
       if (content.length) sections.push({ title: s.title, anchor: s.anchor, content })
     }
@@ -234,7 +238,7 @@ const run = async (): Promise<void> => {
       showcase: await toImages(p.showcase, 'showcase'),
       overview,
       sections,
-      order: (index + 1) * 10,
+      order: p.order ?? (index + 1) * 10,
       featured: true,
       meta: { title: p.meta.title, description: p.meta.description || p.tagline, image: socialImageId },
       _status: 'published',

@@ -1,6 +1,7 @@
 import * as migration_20261205_104421_initial from './20261205_104421_initial';
 import * as migration_20261205_111436_storage_fields from './20261205_111436_storage_fields';
 import * as migration_20261205_214908_hide_testimonials from './20261205_214908_hide_testimonials';
+import * as migration_20261227_093330_interactive_block from './20261227_093330_interactive_block';
 
 export const migrations = [
   {
@@ -16,6 +17,11 @@ export const migrations = [
   {
     up: migration_20261205_214908_hide_testimonials.up,
     down: migration_20261205_214908_hide_testimonials.down,
-    name: '20261205_214908_hide_testimonials'
+    name: '20261205_214908_hide_testimonials',
+  },
+  {
+    up: migration_20261227_093330_interactive_block.up,
+    down: migration_20261227_093330_interactive_block.down,
+    name: '20261227_093330_interactive_block'
   },
 ];
