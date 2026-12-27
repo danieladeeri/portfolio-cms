@@ -35,7 +35,7 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Teloa's positioning is one line: <strong>the human layer, built in</strong>. AI is in the workflow, and people own the judgement and the result. That idea decided how the product works, not just how it's described:</p><ul><li><strong>Owned.</strong> Someone is responsible for a request from brief to handoff.</li><li><strong>Reviewed.</strong> Designs are checked against the brief, and code is reviewed and tested, before anything ships.</li><li><strong>Accountable.</strong> If something isn't right, a person fixes it, not just a prompt.</li></ul>"
+          "html": "<p>Teloa's positioning is one line: <strong>the human layer, built in</strong>. On the website it reads \"Experts do the work, and we use AI in the workflow.\" That idea decided how the product works, not just how it's described:</p><ul><li><strong>Owned.</strong> Someone is responsible for a request from brief to handoff.</li><li><strong>Reviewed.</strong> Designs are checked against the brief, and code is reviewed and tested, before anything ships.</li><li><strong>Accountable.</strong> If something isn't right, a person fixes it, not just a prompt.</li></ul>"
         },
         {
           "type": "gallery",
@@ -264,7 +264,7 @@
         },
         {
           "type": "video",
-          "file": "teloa-website-full-scroll.mp4"
+          "file": "teloa-site-scroll.mp4"
         },
         {
           "type": "richText",
