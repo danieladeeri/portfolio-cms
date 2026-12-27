@@ -7,8 +7,8 @@
   "role": "Product Designer & Engineer",
   "date": "2026-12-27T12:00:00.000Z",
   "websiteUrl": "https://teloa.xyz",
-  "cover": "teloa-cover-boxes.webp",
- "hero": "teloa-hero-wide.webp",
+  "cover": "teloa-cover-apps.webp",
+  "hero": "teloa-hero-apps.webp",
   "logo": "teloa-icon.svg",
   "logoBackground": "#0E0E0E",
   "order": 1,
@@ -70,7 +70,7 @@
           "type": "gallery",
           "items": [
             {
-              "file": "teloa-app-dashboard.webp",
+              "file": "teloa-app-dashboard-nomadyn.webp",
               "size": "full",
               "alt": "Teloa client dashboard: both plan slots in use, the requests table with Holiday ad set queued, recent activity and messages"
             }
@@ -174,16 +174,11 @@
         },
         {
           "type": "richText",
-          "html": "<h3>The share image</h3><p>The share image is often the first thing someone sees of Teloa, in a chat or a feed. I explored several directions in Figma and narrowed them down to these three: the mark lit up in a field of LEDs, and the mark breaking into pixels beside the message, in light and in dark.</p>"
+          "html": "<h3>The share image</h3><p>The share image is often the first thing someone sees of Teloa, in a chat or a feed. I explored several directions in Figma. This one, tried in light and in dark, breaks the mark into pixels beside the message.</p>"
         },
         {
           "type": "gallery",
           "items": [
-            {
-              "file": "teloa-share-led.webp",
-              "size": "full",
-              "alt": "Share image concept: the Teloa mark lit up in a field of LEDs"
-            },
             {
               "file": "teloa-share-light.webp",
               "size": "half",
@@ -212,44 +207,27 @@
         },
         {
           "type": "richText",
-          "html": "<h3>Out in the world</h3><p>The same type, pixels and green carry into the launch pieces for social, Contra and Dribbble.</p>"
+          "html": "<h3>More from the brand</h3><p>Other branding pieces, in the same type, pixels and green. In the star trail, light runs out from a chrome star in small squares and comes back with one answer. The box wipe changes scenes a whole square at a time.</p>"
         },
         {
           "type": "video",
-          "file": "teloa-app-film.mp4"
+          "file": "teloa-star-trail.mp4"
+        },
+        {
+          "type": "video",
+          "file": "teloa-box-wipe.mp4"
+        },
+        {
+          "type": "video",
+          "file": "teloa-app-tour.mp4"
         },
         {
           "type": "gallery",
           "items": [
             {
-              "file": "teloa-post-confirm.webp",
-              "size": "half",
-              "alt": "Teloa artwork: \"Nothing moves until you say so.\""
-            },
-            {
-              "file": "teloa-post-request.webp",
-              "size": "half",
-              "alt": "Teloa artwork: \"One request. Everything in it.\""
-            },
-            {
-              "file": "teloa-post-pins.webp",
-              "size": "half",
-              "alt": "Teloa artwork: \"Feedback, right where it belongs.\""
-            },
-            {
               "file": "teloa-post-mark.webp",
-              "size": "half",
+              "size": "full",
               "alt": "Teloa artwork: the pixel mark on green"
-            },
-            {
-              "file": "teloa-post-steps.webp",
-              "size": "half",
-              "alt": "Teloa artwork: the blueprint steps"
-            },
-            {
-              "file": "teloa-post-footer.webp",
-              "size": "half",
-              "alt": "Teloa artwork: \"Bring the work. We bring the human layer.\""
             }
           ]
         }
