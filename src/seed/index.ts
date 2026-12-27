@@ -60,6 +60,8 @@ type SeedProject = {
   meta: { title: string; description: string }
   /** Card position; lower comes first. Defaults to the project's place in projectFiles × 10. */
   order?: number
+  /** Kept in the CMS as a draft, so it stays off the site. */
+  hidden?: boolean
 }
 type SeedArticle = {
   title: string
@@ -244,7 +246,7 @@ const run = async (): Promise<void> => {
       order: p.order ?? (index + 1) * 10,
       featured: true,
       meta: { title: p.meta.title, description: p.meta.description || p.tagline, image: socialImageId },
-      _status: 'published',
+      _status: p.hidden ? 'draft' : 'published',
     })
   }
   if (only && !onlyArticles) {
