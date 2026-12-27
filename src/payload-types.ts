@@ -151,9 +151,13 @@ export interface Project {
    */
   role?: string | null;
   /**
-   * Card and page cover. Image, GIF or short video.
+   * Project card cover, 4:3. Image or GIF. Keep key content in the top 70%: a bar covers the bottom.
    */
   cover: number | Media;
+  /**
+   * Optional wide artwork for the top of the project page, 16:9. The card cover is used when this is empty.
+   */
+  hero?: (number | null) | Media;
   /**
    * Small round logo on the project card.
    */
@@ -582,6 +586,7 @@ export interface ProjectsSelect<T extends boolean = true> {
   websiteUrl?: T;
   role?: T;
   cover?: T;
+  hero?: T;
   logo?: T;
   logoBackground?: T;
   summary?: T;

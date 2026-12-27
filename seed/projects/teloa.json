@@ -4,10 +4,11 @@
   "tagline": "A managed design and engineering platform: website, client, admin and worker apps",
   "client": "Teloa",
   "category": "Product Design, Web & App Engineering, AI, Branding, Web Design",
-  "role": "Product, Design & Engineering Lead",
+  "role": "Product Designer & Engineer",
   "date": "2026-12-27T12:00:00.000Z",
   "websiteUrl": "https://teloa.xyz",
-  "cover": "teloa-cover-motion.webp",
+  "cover": "teloa-cover-boxes.webp",
+ "hero": "teloa-hero-wide.webp",
   "logo": "teloa-icon.svg",
   "logoBackground": "#0E0E0E",
   "order": 1,
@@ -17,7 +18,7 @@
   "overview": [
     {
       "heading": "The challenge",
-      "html": "<p>After years across product design, branding, marketing, engineering and delivery, one pattern kept showing up: good work rarely failed in the making. It failed in the managing. Now AI has made the making faster, but not better.</p><p>Briefs scatter across threads. Creatives, sites and apps appear in an afternoon, then ship unreviewed and off brief. For a solo founder or a full team, the gap isn't talent or tools. It's a managed system for the work, and people who own the result. Teloa is that system.</p>"
+      "html": "<p>After years across product design, branding, marketing, engineering and delivery, one pattern kept showing up: good work rarely failed in the making. It failed when it was badly managed and nobody owned the result. AI has made the making faster, not better: creatives, sites and apps appear in an afternoon, then ship unreviewed and off brief.</p><p>Teloa is the missing system, with the human layer built in. Every request runs through one platform. Experts do the work, and AI assists in the workflow. Humans own the judgment and check every piece against your brief.</p>"
     },
     {
       "heading": "Who it serves",

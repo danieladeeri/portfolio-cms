@@ -96,7 +96,14 @@ export const Projects: CollectionConfig = {
               type: 'upload',
               relationTo: 'media',
               required: true,
-              admin: { description: 'Card and page cover. Image, GIF or short video.' },
+              admin: { description: 'Project card cover, 4:3. Image or GIF. Keep key content in the top 70%: a bar covers the bottom.' },
+            },
+            {
+              name: 'hero',
+              type: 'upload',
+              relationTo: 'media',
+              label: 'Page hero',
+              admin: { description: 'Optional wide artwork for the top of the project page, 16:9. The card cover is used when this is empty.' },
             },
             {
               type: 'row',

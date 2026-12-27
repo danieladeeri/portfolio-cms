@@ -48,6 +48,8 @@ type SeedProject = {
   date: string
   websiteUrl: string
   cover: string
+  /** Wide artwork for the project page; the cover is used without it. */
+  hero?: string
   logo: string | null
   logoBackground: string
   summaryHtml: string
@@ -231,6 +233,7 @@ const run = async (): Promise<void> => {
       date: p.date,
       websiteUrl: p.websiteUrl || undefined,
       cover: coverId,
+      hero: p.hero ? await media(p.hero, `${p.title} hero artwork`) : null,
       logo: p.logo ? await media(p.logo, `${p.client} logo`) : null,
       logoBackground: p.logoBackground,
       summary: await htmlToLexical(p.summaryHtml),
