@@ -7,17 +7,17 @@
   "role": "Product, Design & Engineering Lead",
   "date": "2026-12-27T12:00:00.000Z",
   "websiteUrl": "https://teloa.xyz",
-  "cover": "teloa-card-cover.webp",
+  "cover": "teloa-cover-motion.webp",
   "logo": "teloa-icon.svg",
   "logoBackground": "#0E0E0E",
   "order": 1,
-  "summaryHtml": "<p>Teloa is a managed design and engineering platform with the human layer built in. Clients subscribe to a design plan and send unlimited requests, which Teloa's in-house experts work on two at a time, or have engineering and other custom work quoted per project. Either way, the brief, the agreed date, messages, files, feedback, deliveries, approvals and invoices all live on the request, in one dashboard, instead of scattered across email and chat.</p><p>I led product and design from the first planning documents, and got hands-on with the engineering and development alongside a small engineering team. In December 2026 I took over the code, led a full redesign of the website and all three apps (client, admin and worker) and rebuilt their front ends, then added Teloa Intelligence, hardened billing and set up analytics ahead of opening sales on 26 December. The demos below replay the product's real flows step by step: let them play, or pick any step.</p>",
+  "summaryHtml": "<p>Teloa is a managed design and engineering platform with the human layer built in. Clients subscribe to a design plan and send unlimited requests, which Teloa's in-house team works on two at a time, or have engineering and other custom work quoted per project. Either way, the brief, the agreed date, messages, files, feedback, deliveries, approvals and invoices all live on the request, in one dashboard.</p><p>I owned the process end to end, from the first planning documents to launch: product, design, brand and the build, working with one other engineer. I refined the website and all three apps (client, admin and worker), rebuilt their frontend and backend logic, added Teloa Intelligence, hardened billing and set up analytics ahead of opening sales. The demos below replay the product's real flows step by step: let them play, or pick any step.</p>",
   "links": [],
   "showcase": [],
   "overview": [
     {
       "heading": "The challenge",
-      "html": "<p>Good work rarely fails in the making. It fails in the managing: briefs buried in email, timelines in someone's head, hand-offs that drop things, and a different freelancer, agency or dev shop for every kind of job. AI made the making faster, but not better.</p>"
+      "html": "<p>After years across product design, branding, marketing, engineering and delivery, one pattern kept showing up: good work rarely failed in the making. It failed in the managing. Now AI has made the making faster, but not better.</p><p>Briefs scatter across threads. Creatives, sites and apps appear in an afternoon, then ship unreviewed and off brief. For a solo founder or a full team, the gap isn't talent or tools. It's a managed system for the work, and people who own the result. Teloa is that system.</p>"
     },
     {
       "heading": "Who it serves",
@@ -25,24 +25,56 @@
     },
     {
       "heading": "The model",
-      "html": "<p>Three design plans, Marketing, Product and Full-Stack, billed monthly or quarterly with 10% off. Requests are unlimited: two run at once, and the rest wait in a queue that moves by itself. Custom projects, like an app build or an AI MVP clean-up, are quote-based and paid inside the same request.</p>"
+      "html": "<p>Three design plans, Marketing, Product and Full-Stack, billed monthly or quarterly with 10% off. Requests are unlimited: two run at once, and the rest wait in a queue that moves by itself.</p><p>Custom projects are quote-based and paid inside the same request: app builds, web apps, AI MVP clean-ups, Framer and Webflow sites, brand refreshes, product explainers, app launch videos, and 2D and 3D animation.</p>"
     }
   ],
   "sections": [
+    {
+      "title": "The human layer",
+      "anchor": "human-layer",
+      "blocks": [
+        {
+          "type": "richText",
+          "html": "<p>Teloa's positioning is one line: <strong>the human layer, built in</strong>. AI is in the workflow, and people own the judgement and the result. That idea decided how the product works, not just how it's described:</p><ul><li><strong>Owned.</strong> Someone is responsible for a request from brief to handoff.</li><li><strong>Reviewed.</strong> Designs are checked against the brief, and code is reviewed and tested, before anything ships.</li><li><strong>Accountable.</strong> If something isn't right, a person fixes it, not just a prompt.</li></ul>"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "teloa-brand-hero.webp",
+              "size": "full",
+              "alt": "Teloa hero artwork: \"Design and engineering, done for you. From idea to built.\""
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Three apps, one request",
       "anchor": "apps",
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Teloa is one Laravel application serving three apps on three subdomains, each built for a different person:</p><ul><li><strong>Client app</strong> (app.teloa.xyz): send requests, propose a date, follow progress, message, comment on files, approve, pay and manage the team.</li><li><strong>Admin app</strong> (admin.teloa.xyz): Teloa's operations team confirm dates, assign experts, send quotes, and check every delivery before the client sees it.</li><li><strong>Worker app</strong> (worker.teloa.xyz): experts see only their own tasks, talk only to the admin, and upload deliveries.</li></ul><p>Three rules shape all of it. The client proposes the date and the admin confirms it, because fixed turnarounds don't fit real work. Deliveries go to the admin first. And clients never see who worked on a request, only the Teloa team.</p>"
+          "html": "<p>Teloa is one Laravel application serving three apps on three subdomains, each built for a different person:</p><ul><li><strong>Client app</strong> (app.teloa.xyz): send requests, propose a date, follow progress, message, comment on files, approve, pay and manage the team.</li><li><strong>Admin app</strong> (admin.teloa.xyz): Teloa's operations team confirm dates, assign the work, send quotes, and check every delivery before the client sees it.</li><li><strong>Worker app</strong> (worker.teloa.xyz): the people doing the work see only their own tasks, talk only to the admin, and upload deliveries.</li></ul><p>Three rules shape all of it. The client proposes the date and the admin confirms it, because fixed turnarounds don't fit real work. Deliveries go to the admin first. And clients never see who worked on a request, only the Teloa team.</p>"
         },
-        { "type": "interactive", "demo": "teloa-request-flow" },
+        {
+          "type": "interactive",
+          "demo": "teloa-request-flow"
+        },
         {
           "type": "richText",
           "html": "<h3>Two slots and a queue</h3><p>Every plan runs two requests at once. A third waits as Queued, and when one is completed the oldest queued request takes the free slot by itself. The dashboard's slot meter shows it at a glance: green for a slot in use, grey for a free one. A request only moves to In review when the admin approves a final delivery, and only the client's approval of that final delivery completes it.</p>"
         },
-        { "type": "gallery", "items": [{ "file": "teloa-app-dashboard.webp", "size": "full", "alt": "Teloa client dashboard: both plan slots in use, the requests table with Holiday ad set queued, recent activity and messages" }] }
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "teloa-app-dashboard.webp",
+              "size": "full",
+              "alt": "Teloa client dashboard: both plan slots in use, the requests table with Holiday ad set queued, recent activity and messages"
+            }
+          ]
+        }
       ]
     },
     {
@@ -51,9 +83,12 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Custom projects are quoted inside the request. The client proposes a timeline, the admin sends a quote and project plan that's valid for 14 days, and accepting it creates the invoice. Paying happens inside Teloa too, on a page with Stripe's card form, so nobody gets bounced to a page that doesn't look like the product.</p>"
+          "html": "<p>Not everything fits a plan. Custom work covers what needs its own scope: a mobile app or web app from scratch, an AI-built MVP that has to be made ready for real users, a Framer or Webflow site, a brand refresh, a product explainer, a launch video, or a one-off design project.</p><p>It's all quoted inside the request. The client proposes a timeline, the admin sends a quote and project plan that's valid for 14 days, and accepting it creates the invoice. Paying happens inside Teloa too, on a page with Stripe's card form, so nobody gets bounced to a page that doesn't look like the product.</p>"
         },
-        { "type": "interactive", "demo": "teloa-custom-quote" },
+        {
+          "type": "interactive",
+          "demo": "teloa-custom-quote"
+        },
         {
           "type": "richText",
           "html": "<h3>Billing that matches the work</h3><ul><li>Pausing doesn't move the billing date. Unused days become account credit, using Stripe's true pause and resume.</li><li>A request that won't finish before renewal asks the client to commit to the next cycle, so a project never stops halfway.</li><li>Plan changes apply straight away with proration, or at the billing date. Price changes move subscriptions over at renewal, never mid-cycle.</li><li>Cancelling happens inside Teloa, not in a hosted portal, with a clear list of what changes.</li></ul>"
@@ -66,9 +101,12 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Feedback lives on the file, at the exact spot: numbered pins on images, and comments pinned to a page in a PDF or to a moment in a video. Comments follow the file, so the client's copy and the expert's internal copy share one thread. Comments on a delivery reach the expert by themselves; on files shared in the chat, the admin decides when the expert sees them.</p>"
+          "html": "<p>Feedback lives on the file, at the exact spot: numbered pins on images, and comments pinned to a page in a PDF or to a moment in a video. Comments follow the file, so the client's copy and the team's internal copy share one thread. Comments on a delivery reach the person doing the work by themselves; on files shared in the chat, the admin decides when to pass them on.</p>"
         },
-        { "type": "interactive", "demo": "teloa-comments" }
+        {
+          "type": "interactive",
+          "demo": "teloa-comments"
+        }
       ]
     },
     {
@@ -79,20 +117,27 @@
           "type": "richText",
           "html": "<p>\"Where is this?\", \"What's waiting on me?\", \"Can I pause right now?\": questions that used to need a message and a wait. Teloa Intelligence, which clients open as Ask Teloa, answers them from the workspace, and acts on them with the client's say-so.</p>"
         },
-        { "type": "interactive", "demo": "teloa-ask" },
+        {
+          "type": "interactive",
+          "demo": "teloa-ask"
+        },
         {
           "type": "richText",
-          "html": "<ul><li>It's built inside the app, not as a separate service, so it uses Teloa's own sign-in and permissions. It can only see and do what that client could.</li><li>Nothing changes until the client confirms it on a card. Cards re-check before they run, expire after 30 minutes and only work for the person who asked. Every action goes through the same route as the app's own button.</li><li>Text inside briefs and messages is treated as data, never as instructions.</li><li>It never names the person who did the work, and never brings up cancelling unless asked: someone who wants to pause isn't asking to leave.</li><li>It runs on an open model through OpenRouter, the cheapest one that does the job well, only with providers that keep no data. There are daily limits per person, and chats are deleted after 90 days.</li><li>Answers stream as they're written, with cards for plans, deliveries and messages instead of walls of text.</li></ul>"
+          "html": "<ul><li>It's built inside the app, not as a separate service, so it uses Teloa's own sign-in and permissions. It can only see and do what that client could.</li><li>Nothing changes until the client confirms it on a card. Cards re-check before they run, expire after 30 minutes and only work for the person who asked. Every action goes through the same route as the app's own button.</li><li>Text inside briefs and messages is treated as data, never as instructions.</li><li>It never names the person who did the work, and never brings up cancelling unless asked: someone who wants to pause isn't asking to leave.</li><li>Nothing clients ask is kept by the AI provider. There are daily limits per person, and chats are deleted after 90 days.</li><li>Answers stream as they're written, with cards for plans, deliveries and messages instead of walls of text.</li></ul>"
+        },
+        {
+          "type": "video",
+          "file": "teloa-intelligence-film.mp4"
         }
       ]
     },
     {
-      "title": "The redesign",
-      "anchor": "redesign",
+      "title": "Refining the product",
+      "anchor": "refinement",
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>The December redesign started with a constraint: front end only. Links are wired into emails, so it changed no URLs and added no backend flows apart from search and filtering. Every screen was designed in Figma first, starting from the live app captured back into Figma.</p><ul><li><strong>Boxy and quiet:</strong> square corners, 1px lines, no decorative dots or coloured strokes, and a scrollbar that matches.</li><li><strong>Blueprint illustrations:</strong> line drawings that bleed off card corners and explain each stat and empty state.</li><li><strong>Speed as a feature:</strong> links preload on hover or tap, and panels are cached across all three apps, so clicks feel instant.</li><li><strong>Phone versions</strong> of the admin and worker apps, which used to say \"use a computer\".</li><li>Seven illustrated error pages, a board view for requests, and a first-run walkthrough with animated scenes of the real flows.</li></ul>"
+          "html": "<p>With the flows in place, I went through every screen of the client, admin and worker apps and refined it, in Figma first and then in code, rebuilding the frontend and the logic behind it along the way.</p><ul><li><strong>Boxy and quiet:</strong> square corners, 1px lines, no decorative dots or coloured strokes, and a scrollbar that matches.</li><li><strong>Blueprint illustrations:</strong> line drawings that bleed off card corners and explain each stat and empty state.</li><li><strong>Speed as a feature:</strong> links preload on hover or tap, and panels are cached across all three apps, so clicks feel instant.</li><li><strong>Every app works on a phone,</strong> admin and worker included.</li><li>Search and filters, a board view for requests, seven illustrated error pages, and a first-run walkthrough with animated scenes of the real flows.</li></ul>"
         }
       ]
     },
@@ -100,15 +145,112 @@
       "title": "Brand",
       "anchor": "brand",
       "blocks": [
-        { "type": "gallery", "items": [{ "file": "teloa-brand-board.webp", "size": "full", "alt": "Teloa brand board: the pixel-slant logo, serif and mono type, and the blueprint illustrations" }] },
         {
-          "type": "richText",
-          "html": "<h3>A pixel slant</h3><p>In December the mark was refreshed, not replaced: the same three bars, now in whole-pixel steps with a slant, in white only. The slant gives a sense of speed, the shortest path from idea to built, and the pixels add a technical, slightly retro character. The wordmark became a pixel serif, while headlines stayed in a clean serif against mono body text, because pixel headlines looked heavy.</p>"
+          "type": "gallery",
+          "items": [
+            {
+              "file": "teloa-brand-identity.webp",
+              "size": "full",
+              "alt": "Teloa brand board: the pixel-slant logo, Perfectly Nineties and Geist Mono, and the blueprint illustrations"
+            }
+          ]
         },
-        { "type": "video", "file": "teloa-logo-dash-in.mp4" },
         {
           "type": "richText",
-          "html": "<p>The logo animation dashes in already leaning, steps back to the slant and wipes the wordmark on in pixel columns. It moves in whole-pixel steps, like an old game sprite, while the sound stays quiet and classy, nothing that sounds like a game.</p><h3>The human layer</h3><p>The positioning moved from \"design subscription\" to a managed design and engineering platform with the human layer built in: experts do the work, AI assists. That means experts in the workflow who own the judgement and the result, not people who only check AI output.</p>"
+          "html": "<h3>A pixel slant</h3><p>The logo is three bars built from whole-pixel steps, set on a slant, with a pixel-serif wordmark. The slant gives a sense of speed, the shortest path from idea to built, and the pixels add a technical, slightly retro character. Headlines are set in Perfectly Nineties and everything else in Geist Mono.</p>"
+        },
+        {
+          "type": "video",
+          "file": "teloa-logo-dash-in.mp4"
+        },
+        {
+          "type": "richText",
+          "html": "<p>The logo animation dashes in already leaning, steps back to the slant and wipes the wordmark on in pixel columns. It moves in whole-pixel steps, like an old game sprite, while the sound stays quiet and classy.</p><h3>The footer</h3><p>The same pixels close every page of the website. The mark builds itself square by square, sheds a few green ones, and starts again beside a stepped green hill.</p>"
+        },
+        {
+          "type": "video",
+          "file": "teloa-footer-motion.mp4"
+        },
+        {
+          "type": "richText",
+          "html": "<h3>The share image</h3><p>The share image is often the first thing someone sees of Teloa, in a chat or a feed. I explored several directions in Figma and narrowed them down to these three: the mark lit up in a field of LEDs, and the mark breaking into pixels beside the message, in light and in dark.</p>"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "teloa-share-led.webp",
+              "size": "full",
+              "alt": "Share image concept: the Teloa mark lit up in a field of LEDs"
+            },
+            {
+              "file": "teloa-share-light.webp",
+              "size": "half",
+              "alt": "Share image concept: the mark breaking into pixels beside the message, light"
+            },
+            {
+              "file": "teloa-share-dark.webp",
+              "size": "half",
+              "alt": "Share image concept: the mark breaking into pixels beside the message, dark"
+            }
+          ]
+        },
+        {
+          "type": "richText",
+          "html": "<p>The one we went with draws the mark as a blueprint on one side and sets the message into Teloa green pixels on the other. It brings the drawings, the pixels and the green together in one frame.</p>"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "teloa-share-final.webp",
+              "size": "full",
+              "alt": "The final Teloa share image: a split panel with the message and the mark as a blueprint"
+            }
+          ]
+        },
+        {
+          "type": "richText",
+          "html": "<h3>Out in the world</h3><p>The same type, pixels and green carry into the launch pieces for social, Contra and Dribbble.</p>"
+        },
+        {
+          "type": "video",
+          "file": "teloa-app-film.mp4"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "teloa-post-confirm.webp",
+              "size": "half",
+              "alt": "Teloa artwork: \"Nothing moves until you say so.\""
+            },
+            {
+              "file": "teloa-post-request.webp",
+              "size": "half",
+              "alt": "Teloa artwork: \"One request. Everything in it.\""
+            },
+            {
+              "file": "teloa-post-pins.webp",
+              "size": "half",
+              "alt": "Teloa artwork: \"Feedback, right where it belongs.\""
+            },
+            {
+              "file": "teloa-post-mark.webp",
+              "size": "half",
+              "alt": "Teloa artwork: the pixel mark on green"
+            },
+            {
+              "file": "teloa-post-steps.webp",
+              "size": "half",
+              "alt": "Teloa artwork: the blueprint steps"
+            },
+            {
+              "file": "teloa-post-footer.webp",
+              "size": "half",
+              "alt": "Teloa artwork: \"Bring the work. We bring the human layer.\""
+            }
+          ]
         }
       ]
     },
@@ -120,12 +262,10 @@
           "type": "richText",
           "html": "<p>teloa.xyz is built with Next.js 16, Tailwind and Motion. It reads plans, prices and blog posts live from the app's API, so the site and the product never disagree.</p>"
         },
-        { "type": "gallery", "items": [
-          { "file": "teloa-web-process.webp", "size": "full", "alt": "teloa.xyz: \"One platform. One process.\" with the four blueprint steps" },
-          { "file": "teloa-web-intelligence.webp", "size": "full", "alt": "teloa.xyz: Teloa Intelligence and the human layer sections" },
-          { "file": "teloa-web-pricing.webp", "size": "full", "alt": "teloa.xyz: the Marketing, Product and Full-Stack plans and custom projects" },
-          { "file": "teloa-web-blog.webp", "size": "full", "alt": "teloa.xyz: the blog with editorial collage covers" }
-        ] },
+        {
+          "type": "video",
+          "file": "teloa-website-full-scroll.mp4"
+        },
         {
           "type": "richText",
           "html": "<ul><li>The hero is a live, coded copy of the client app that drives itself through a real tour. It fades in over a still image, so the page still paints fast.</li><li>On phones, pricing becomes a pinned carousel: the plan cards slide across as you scroll, then the page moves on.</li><li>An SEO and AI-search audit fixed what was hurting: crawlers blocked from scripts and styles, every page claiming to be the homepage, and FAQ answers hidden from the page source.</li><li>Structured data for the company, plans and FAQ, an llms.txt, and Bing Webmaster Tools, because Bing feeds AI search.</li><li>The liquid-metal effect loads after the page, so it doesn't cost phones seconds of CPU on first paint.</li></ul>"
@@ -136,7 +276,10 @@
       "title": "Architecture, hosting and deployment",
       "anchor": "stack",
       "blocks": [
-        { "type": "interactive", "demo": "teloa-architecture" },
+        {
+          "type": "interactive",
+          "demo": "teloa-architecture"
+        },
         {
           "type": "richText",
           "html": "<ul><li><strong>Laravel 12 with Inertia and React</strong> for the apps: one codebase, three apps split by subdomain. Fortify handles sign-in with two-step verification, Cashier and Stripe handle billing (the workspace pays, not the person), and Reverb pushes real-time updates.</li><li><strong>PostgreSQL</strong>, with the tests running on PostgreSQL too, because SQLite let through queries production would refuse.</li><li><strong>Redis</strong> for queues and cache, with separate databases for staging, so the two never skip each other's scheduled jobs.</li><li><strong>DigitalOcean Spaces and a CDN</strong> for files and media.</li><li><strong>A DigitalOcean Droplet</strong> rather than a managed platform: the real-time server, queue workers and per-minute scheduler need a long-running server under Teloa's control. One server runs live and staging. The database is managed separately with daily backups, and the server itself is backed up daily for $4.80 a month.</li></ul><h3>Staging first, always</h3><p>Every change goes to staging first (test.teloa.xyz and the staging apps), gets checked, then merges to live. Tests run on staging, and live only receives code that has already passed them, which also keeps CI minutes down. Deploys run from GitHub Actions over SSH, and the server pulls with its own read-only deploy key.</p>"
@@ -151,7 +294,10 @@
           "type": "richText",
           "html": "<p>PostHog covers the website and the client app in one place, so a journey can be followed from a search result to a payment. The admin and worker apps send nothing, and neither does staging.</p><ul><li>Visits are counted without storing anything in the browser until someone accepts cookies.</li><li>Replays only run after Accept, with every word and image in the app masked, because client briefs and messages are private.</li><li>People are known by account number only: no names, emails, titles or files.</li></ul><p>Alerts land in a private Slack channel: new or returning errors, error spikes, an hourly count when there were errors, instant messages for the moments that matter (a sign-up, a request, an accepted quote, a payment, a booked call), and the whole overview board, all 14 charts, every morning at 9:00 Lagos time.</p>"
         },
-        { "type": "interactive", "demo": "teloa-ops" }
+        {
+          "type": "interactive",
+          "demo": "teloa-ops"
+        }
       ]
     },
     {
@@ -160,7 +306,7 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Before sales opened, an end-to-end test plan walked every journey across the client, admin and worker apps, emails and their buttons included, against what the product is supposed to do rather than what the code happened to do. About 160 numbered findings were fixed, the automated tests grew from about 170 to nearly 600, and payments, pauses and resumes were tested with Stripe's test clocks. On 26 December the waitlist was switched off, and teloa.xyz opened plans and sign-in.</p>"
+          "html": "<p>Before sales opened, an end-to-end test plan walked every journey across the client, admin and worker apps, emails and their buttons included, against what the product is supposed to do rather than what the code happened to do. About 160 numbered findings were fixed, the automated tests grew from about 170 to nearly 600, and payments, pauses and resumes were tested with Stripe's test clocks. With that done, teloa.xyz opened plans and sign-in.</p>"
         }
       ]
     }

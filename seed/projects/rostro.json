@@ -7,21 +7,21 @@
   "role": "Product, Design & Engineering Lead",
   "date": "2026-12-27T12:00:00.000Z",
   "websiteUrl": "https://rostro.app",
-  "cover": "rostro-card-cover.webp",
+  "cover": "rostro-cover-motion.webp",
   "logo": "rostro-icon.svg",
   "logoBackground": "#0B0B0B",
   "order": 2,
-  "summaryHtml": "<p>Rostro is an iOS and Android app that takes a creator from an idea to a posted video. Find what's trending in your niche, turn it into a script with AI, read it on a teleprompter while you record, edit with captions and music, then hand it to TikTok, Instagram or YouTube.</p><p>I led it end to end: the plan, the UX and UI, the brand, the website, and the build of the app, its backend and its AI, from the first plan on 23 November 2026 to a live production backend in late December. This page walks through the decisions and the reasons behind them. The demos replay the app's real flows step by step: let them play, pick a step, or tap the app yourself.</p>",
+  "summaryHtml": "<p>Rostro is an iOS and Android app that takes a creator from an idea to a posted video. The idea can start anywhere: what's trending in your niche, a link to a post you liked, a proven opening from the hook bank, a topic of your own, or a question to Rostro AI. Rostro turns it into a script, or you bring one you've already written. Then you read it on a teleprompter while you record, edit with captions and music, and hand the video to TikTok, Instagram or YouTube.</p><p>I led it end to end: the plan, the UX and UI, the brand, the website, and the build of the app, its backend and its AI, from the first plan on 23 November 2026 to a live production backend in late December. This page walks through the decisions and the reasons behind them. The demos replay the app's real flows step by step: let them play, pick a step, or tap the app yourself.</p>",
   "links": [],
   "showcase": [],
   "overview": [
     {
       "heading": "The challenge",
-      "html": "<p>Making a video means juggling four tools: a trend site to find ideas, a chatbot to write, a teleprompter app to read and an editor to cut and caption. It's easy to lose the video somewhere in between, usually at the point of knowing what to say.</p><p>Rostro puts the whole loop in one app: idea, script, record, edit, post.</p>"
+      "html": "<p>Making a video means juggling apps: one to find ideas, one to write, a teleprompter to read from and an editor to cut and caption. It's easy to lose the video somewhere in between, usually at the very start, at the point of knowing what to say.</p><p>And ideas don't come from one place. It might be a trend, a post you saved, a great opening line, a topic you know well, or a rough script in your notes. Rostro takes any of them as the starting point and keeps the whole loop in one app: idea, script, record, edit, post.</p>"
     },
     {
       "heading": "Who it serves",
-      "html": "<p>Creators who post short and long videos on TikTok, Reels, Shorts and YouTube, from their first video to their thousandth, anywhere in the world. That shaped a lot of decisions: 37 app languages, scripts in over 170 languages, trends per country with a Worldwide option, 60 niches, one price list that the stores convert into local currency, and age rules that follow each country's law.</p>"
+      "html": "<p>Creators who post short and long videos on TikTok, Reels, Shorts and YouTube, from their first video to their thousandth, anywhere in the world. That shaped a lot of decisions: 37 app languages, scripts in over 170 languages, 60 niches, prices in US dollars that every region pays in its own currency, and age rules that follow each country's law.</p>"
     },
     {
       "heading": "Where it stands",
@@ -35,7 +35,7 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Rostro started on 23 November 2026 as a plan called \"Creator Teleprompter App\". Writing the plan showed that the teleprompter was only one step. The real job was getting from an idea to a posted video, so the scope grew into one loop: <strong>idea → script → record → edit → post</strong>.</p><h3>Design before code</h3><p>Every flow was designed in Figma first: flow charts, end-to-end wireframes, then about 260 hi-fi screens on a shared component library. The build started on 4 December, once the main flow was drawn end to end, from Home to export and hand-off.</p><h3>A build plan in 13 steps</h3><p>Foundation, sign-in and onboarding, credits and paywalls, scripts, the teleprompter and recording, the library, export and share, trending ideas, scripts from a pasted link, Follow my voice, the editor and captions, production and the stores, and Rostro AI. Each step had a \"done when\" test on a real phone.</p><h3>Rules from day one</h3><ul><li>One branch and one small pull request per task; nothing goes straight to main.</li><li>Row-level security on every database table.</li><li>Keys never in code or chat.</li><li>Any paid service, new vendor, price or paywall copy needs my sign-off first.</li></ul><h3>What changed between the plan and the build</h3><ul><li><strong>Video editor:</strong> planned as a bought SDK, shipped as our own engine on Apple's and Google's video frameworks (the story is below).</li><li><strong>AI:</strong> planned on Hugging Face, shipped on OpenRouter with open models, after model tests in several languages and a check on where data goes.</li><li><strong>Markets:</strong> planned for the US and Nigeria, shipped worldwide with trends for every country.</li><li><strong>Pricing:</strong> planned with naira prices and a second payment rail, shipped as one US-dollar price list that Apple and Google convert.</li><li><strong>Music:</strong> planned as a paid catalogue, shipped as 95 public-domain songs and 455 sound effects, for $0.</li></ul>"
+          "html": "<p>Rostro started on 23 November 2026 as a plan called \"Creator Teleprompter App\". Writing the plan showed that the teleprompter was only one step. The real job was getting from an idea to a posted video, so the scope grew into one loop: <strong>idea → script → record → edit → post</strong>.</p><h3>Design before code</h3><p>Every flow was designed in Figma first: flow charts, end-to-end wireframes, then about 260 hi-fi screens on a shared component library. The build started on 4 December, once the main flow was drawn end to end, from Home to export and hand-off.</p><h3>A build plan in 13 steps</h3><p>Foundation, sign-in and onboarding, credits and paywalls, scripts, the teleprompter and recording, the library, export and share, trending ideas, the hook bank, scripts from a pasted link, Follow my voice, the editor and captions, production and the stores, and Rostro AI. Each step had a \"done when\" test on a real phone.</p><h3>Rules from day one</h3><ul><li>One branch and one small pull request per task; nothing goes straight to main.</li><li>Row-level security on every database table.</li><li>Keys never in code or chat.</li><li>Any paid service, new vendor, price or paywall copy needs my sign-off first.</li></ul><h3>What changed between the plan and the build</h3><ul><li><strong>Video editor:</strong> planned as a bought SDK, shipped as our own engine on Apple's and Google's video frameworks (the story is below).</li><li><strong>AI:</strong> the models changed after side-by-side tests in several languages and a check on where data goes.</li><li><strong>Pricing:</strong> priced in US dollars, and every region pays in its own currency.</li><li><strong>Music:</strong> planned as a paid catalogue, shipped as 95 public-domain songs and 455 sound effects, for $0.</li></ul>"
         }
       ]
     },
@@ -45,12 +45,23 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Most creators stall at \"what do I post?\". Home answers it every morning with what's growing in your niche and country, ranked, with the numbers that matter: growth this week, views, and how far a post outperformed its own channel.</p>"
+          "html": "<p>Most creators stall at \"what do I post?\", and there's more than one good answer. So Rostro doesn't bet on a single source of ideas. There are six ways to start, and they all end in the same script editor:</p><ul><li><strong>Trending ideas:</strong> what's growing in your niche and country, fresh every morning.</li><li><strong>Paste a link:</strong> a TikTok, Instagram or YouTube post you liked. Rostro uses the idea, the hook and the structure, never the words.</li><li><strong>The hook bank:</strong> 65 proven openings in nine groups, from \"Relatable\" to \"Ranking\". Pick one, add your topic, and Rostro fills in the blanks.</li><li><strong>Your own topic:</strong> type it or say it, and get a full script on it.</li><li><strong>Your own script:</strong> write it, paste it or dictate it, with no AI and no credits.</li><li><strong>Rostro AI:</strong> ask for ideas, hooks or a script, by chat or by voice.</li></ul>"
         },
-        { "type": "interactive", "demo": "rostro-idea-to-script" },
+        {
+          "type": "interactive",
+          "demo": "rostro-ways-in"
+        },
         {
           "type": "richText",
-          "html": "<h3>How trends are found</h3><p>A scheduled database job refreshes every niche and country someone viewed in the last week, each morning from 06:00 UTC. It searches TikTok, Instagram and YouTube in the local language and in English through two licensed data suppliers, each the other's backup. It keeps posts from the last 30 days that clear a trending bar and checks they really fit the niche. \"Why it's trending\" and a suggested hook are written in the background, in each user's language. Everyone who follows that niche in that country shares the same list, so it costs a cent or two a day instead of a call per person.</p><h3>Scripts that fit the length you pick</h3><p>Every script is checked before it's saved. The model gets a sentence count rather than a word count, because in testing models kept to sentences far better. If the length still lands outside 80–125% of the target, one repair call rewrites only the body, so the hook never changes. A language check refuses a script written in the wrong language. Then one database transaction spends the 2 credits and saves the script: if anything fails, nobody is charged.</p><p>Ideas don't only come from trends. A script can start from a pasted post (\"we use the idea and structure, never the words\"), from a hook bank of 65 proven openings, or from your own topic.</p>"
+          "html": "<h3>From an idea to a timed script</h3><p>Whichever way it starts, the next steps are the same: check the topic, pick a length and a tone, and generate. Here is the whole path from a trending idea, which comes with why it's working and a suggested hook.</p>"
+        },
+        {
+          "type": "interactive",
+          "demo": "rostro-idea-to-script"
+        },
+        {
+          "type": "richText",
+          "html": "<h3>Scripts that fit the length you pick</h3><p>Every script is checked before it's saved. The AI gets a sentence count rather than a word count, because in testing it kept to sentences far better. If the length still lands outside 80–125% of the target, one repair pass rewrites only the body, so the hook never changes. A language check refuses a script written in the wrong language. Then one database transaction spends the 2 credits and saves the script: if anything fails, nobody is charged.</p>"
         }
       ]
     },
@@ -60,12 +71,15 @@
       "blocks": [
         {
           "type": "richText",
-          "html": "<p>Some people don't want to browse; they want to say what they need. Rostro AI is an assistant you can type or talk to. It finds ideas, writes scripts, and knows your niche, your country and your credits.</p>"
+          "html": "<p>Some people don't want to browse; they want to say what they need. Rostro AI is an assistant you can type or talk to. It finds ideas, suggests hooks, writes a script from a topic or a post link, and knows your niche, your country and your credits.</p>"
         },
-        { "type": "interactive", "demo": "rostro-ai" },
+        {
+          "type": "interactive",
+          "demo": "rostro-ai"
+        },
         {
           "type": "richText",
-          "html": "<h3>Cheap, private and hard to break</h3><ul><li>Only open-weight models, through OpenRouter, with data collection switched off on every request. DeepSeek V4.1 Flash answers chat and Gemma 4 writes scripts, each the other's fallback. An overnight test picked the split: DeepSeek chose the right action 64 times out of 64 in chat, but copied reference wording in scripts, so Gemma kept scripts.</li><li>A simple request gets one quick call. A request that needs several steps is passed to a second model slot, which the server can point at a bigger model without an app update.</li><li>Replies come back as JSON with a fixed set of actions, and every reply is validated. An invented idea, a link you never sent or an unknown action counts as a wrong answer, and the next model tries.</li><li>Anything that costs credits needs your yes first. The assistant can propose a script, but never write one on its own.</li><li>Each reply costs 1 credit, charged in the same transaction that saves it.</li></ul><h3>A voice that starts fast</h3><p>Out loud, Rostro AI speaks with one of two voices, picked from sixteen samples. Replies are split at sentence ends into growing chunks, so speech starts within seconds and plays without gaps, with the phone's own voice as the last fallback. A ten-second reply costs about $0.002 to speak, under a daily spending cap.</p>"
+          "html": "<h3>Cheap, private and hard to break</h3><ul><li>Several models were tested side by side, and the jobs were split: one answers chat, one writes scripts, and each is the other's fallback. Data collection is switched off on every request.</li><li>A simple request gets one quick call, and one that needs several steps goes to a stronger model. Either can be swapped on the server without an app update.</li><li>Replies come back as JSON with a fixed set of actions, and every reply is validated. An invented idea, a link you never sent or an unknown action counts as a wrong answer, and the next model tries.</li><li>Anything that costs credits needs your yes first. The assistant can propose a script, but never write one on its own.</li><li>Each reply costs 1 credit, charged in the same transaction that saves it.</li></ul><h3>A voice that starts fast</h3><p>Out loud, Rostro AI speaks with one of two voices, picked from sixteen samples. Replies are split at sentence ends into growing chunks, so speech starts within seconds and plays without gaps, with the phone's own voice as the last fallback. Speech runs under a daily spending cap.</p>"
         }
       ]
     },
@@ -77,7 +91,10 @@
           "type": "richText",
           "html": "<p>The camera screen has one job: keep your eyes on the lens and your place in the script.</p>"
         },
-        { "type": "interactive", "demo": "rostro-teleprompter" },
+        {
+          "type": "interactive",
+          "demo": "rostro-teleprompter"
+        },
         {
           "type": "richText",
           "html": "<p><strong>Fixed speed</strong> scrolls at your reading pace, 150 words a minute times your speed, and you can drag it at any time. <strong>Follow my voice</strong> doesn't scroll by itself. It listens, keeps the next word in view and greys out what you've already said. It runs entirely on the phone, with the system's own speech recognition: no server, no cost, and nothing you say leaves the device. After eight unmatched words it shows \"Lost your place\" and searches the whole script. Scripts in languages written without spaces, like Japanese or Thai, are matched a character at a time.</p><p>The camera can flip mid-take, and pause and resume into the same file. Leaving the app pauses the take instead of losing it. And there are no effects on these screens at all: a hard rule to keep the phone cool and the battery alive while it records.</p>"
@@ -92,11 +109,17 @@
           "type": "richText",
           "html": "<p>The plan from 23 November was to buy the video editor. By 22 December the shortlist was IMG.LY's CE.SDK, BytePlus (from ByteDance, CapCut's owner), Meishe, Banuba, or building our own, judged by how much of our own design we could keep. All four kits were priced by quote. IMG.LY was the first choice, so I asked them for a written one: prices at 5,000, 50,000 and 250,000 monthly users, whether their engine could run under our own screens, and how exports and watermarks were counted. I kept the conversation in writing and sent them our editor designs.</p><p>The offer was a per-user licence that cost hundreds of euros a month before Rostro had a single user, with the prices for the numbers we expected held back for a call. That's thousands of euros a year, growing with every user, for something Apple and Google already give away: AVFoundation on iPhone and Media3 on Android.</p><p>So the same afternoon I asked the obvious question: why not build it? Less than an hour later, a test engine on AVFoundation passed in the simulator under our own screens: preview, split, speed changes and export with sound, with no watermark. By the evening both apps ran the editor on our own engine, and IMG.LY's code, package and licence key were gone. The Android engine still has to be tested on real phones.</p>"
         },
-        { "type": "interactive", "demo": "rostro-build-vs-buy" },
-        { "type": "interactive", "demo": "rostro-editor" },
+        {
+          "type": "interactive",
+          "demo": "rostro-build-vs-buy"
+        },
+        {
+          "type": "interactive",
+          "demo": "rostro-editor"
+        },
         {
           "type": "richText",
-          "html": "<h3>How the engine works</h3><ul><li>One TypeScript contract, two native engines: Swift on AVFoundation for iPhone, Kotlin on Media3 for Android, plus a fake for tests. Every edit returns the whole new state, and the screen redraws from it.</li><li>After each edit, the iPhone engine rebuilds one composition from a plain list of clips. Moving or pinching a clip only changes the layout, which is fast enough to follow a finger.</li><li>Drafts are saved in each file's own time, so captions stay in sync through any trim, split, speed change or move.</li><li>Captions are drawn once as images and burned into the export, and the preview draws them the same way, so what you see is what you post.</li><li>Loud moments go through a soft limiter instead of clipping, so a boosted voice-over doesn't crackle.</li><li>Undo and redo keep 50 snapshots, and one drag of a slider counts as one step.</li></ul><h3>Captions and music for $0</h3><p>Captions come from Whisper running on the phone. The model downloads once in the background, then works offline, free and unlimited. Music had the same build-vs-buy moment on the same day: a paid catalogue was too expensive, so Rostro ships 95 public-domain songs and 455 sound effects, with every licence saved in case a post is ever claimed.</p>"
+          "html": "<h3>How the engine works</h3><ul><li>One TypeScript contract, two native engines: Swift on AVFoundation for iPhone, Kotlin on Media3 for Android, plus a fake for tests. Every edit returns the whole new state, and the screen redraws from it.</li><li>After each edit, the iPhone engine rebuilds one composition from a plain list of clips. Moving or pinching a clip only changes the layout, which is fast enough to follow a finger.</li><li>Drafts are saved in each file's own time, so captions stay in sync through any trim, split, speed change or move.</li><li>Captions are drawn once as images and burned into the export, and the preview draws them the same way, so what you see is what you post.</li><li>Loud moments go through a soft limiter instead of clipping, so a boosted voice-over doesn't crackle.</li><li>Undo and redo keep 50 snapshots, and one drag of a slider counts as one step.</li></ul><h3>Captions and music for $0</h3><p>Captions are made on the phone itself. One download in the background, then they work offline, free and unlimited. Music had the same build-vs-buy moment on the same day: a paid catalogue was too expensive, so Rostro ships 95 public-domain songs and 455 sound effects, with every licence saved in case a post is ever claimed.</p>"
         }
       ]
     },
@@ -108,7 +131,10 @@
           "type": "richText",
           "html": "<p>TikTok keeps posts from unaudited apps private, Instagram only lets business accounts publish, and YouTube locks unverified uploads to private. Posting from inside Rostro would have meant worse results for creators. So Rostro exports, copies your caption, and hands the video to the app you post on: straight into its posting screen on Android, through the share sheet on iPhone.</p>"
         },
-        { "type": "interactive", "demo": "rostro-export" },
+        {
+          "type": "interactive",
+          "demo": "rostro-export"
+        },
         {
           "type": "richText",
           "html": "<p>Free exports are 720p with a small watermark; Pro exports are 1080p without one. The preview doubles as the progress bar: the video comes into colour as it renders.</p>"
@@ -123,17 +149,32 @@
           "type": "richText",
           "html": "<p>\"Rostro\" is Spanish for \"face\", because the core action is looking at the lens while you read. The name was picked on 3 December from 69 candidates.</p>"
         },
-        { "type": "gallery", "items": [{ "file": "rostro-brand-board.webp", "size": "full", "alt": "Rostro brand board: the live-dot wordmark, app icons, the five step colours and the type" }] },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "rostro-brand-board.webp",
+              "size": "full",
+              "alt": "Rostro brand board: the live-dot wordmark, app icons, the five step colours and the type"
+            }
+          ]
+        },
         {
           "type": "richText",
           "html": "<h3>The live dot</h3><p>I explored four logo directions and chose the live dot: \"rostr\" with a solid lime dot in place of the last \"o\", the light that tells you you're on. The app icon is an \"r\" with the dot; Rostro AI gets the \"r\" with a sparkle.</p><h3>A colour for each step</h3><p>Black, with lime leading, and a colour for each step of the loop: lime for the idea, violet for the script, coral for recording, sky for editing and yellow for posting. They're used as big flat blocks, never faded tints. Host Grotesk ExtraBold carries the headlines and Geist everything else, in sentence case, with rounded shapes and fills rather than strokes.</p><h3>Motion</h3><p>The brand moves: liquid-metal buttons and headlines, a beam that travels along the edge of whatever matters, an orb for Rostro AI and a voice glow that follows its words. Every effect has a still version for Reduce Motion, and none run on the camera screens. The splash shows the idea in two seconds: rows of the logo converge into one, then settle.</p>"
         },
-        { "type": "interactive", "demo": "rostro-splash" },
+        {
+          "type": "interactive",
+          "demo": "rostro-splash"
+        },
         {
           "type": "richText",
           "html": "<p>The same motion in the app: Rostro AI listening, thinking and answering, the welcome cards, and the teleprompter with Follow my voice.</p>"
         },
-        { "type": "video", "file": "rostro-app-motion-strip.mp4" }
+        {
+          "type": "video",
+          "file": "rostro-app-motion-strip.mp4"
+        }
       ]
     },
     {
@@ -144,16 +185,45 @@
           "type": "richText",
           "html": "<p>rostro.app needed good search results and a lot of motion and parallax, so it's built with Next.js 16 and exported as a static site, with Motion and Lenis for the scroll work. It was designed in Figma first and ships in 37 languages, with language tags, a dated sitemap and an llms.txt for AI search. The copy presents the product as it is, with no \"coming soon\". The photos follow one brief, candid film photography: high contrast, a subtle warm grade, lifestyle over studio.</p>"
         },
-        { "type": "gallery", "items": [
-          { "file": "rostro-web-statement.webp", "size": "full", "alt": "rostro.app: \"Rostro writes the script so you can just hit record\" with a stream of creator photos" },
-          { "file": "rostro-web-trends.webp", "size": "full", "alt": "rostro.app: \"Fresh ideas for your niche, every morning\" with trending idea cards" }
-        ] },
-        { "type": "video", "file": "rostro-website-scroll.mp4" },
-        { "type": "gallery", "items": [
-          { "file": "rostro-web-steps.webp", "size": "full", "alt": "rostro.app: the record, captions and export steps" },
-          { "file": "rostro-web-ask.webp", "size": "full", "alt": "rostro.app: \"Or just ask\" with the Rostro AI chat on a phone" },
-          { "file": "rostro-web-record.webp", "size": "full", "alt": "rostro.app: the teleprompter section with a giant \"record\" headline" }
-        ] },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "rostro-web-statement.webp",
+              "size": "full",
+              "alt": "rostro.app: \"Rostro writes the script so you can just hit record\" with a stream of creator photos"
+            },
+            {
+              "file": "rostro-web-trends.webp",
+              "size": "full",
+              "alt": "rostro.app: \"Fresh ideas for your niche, every morning\" with trending idea cards"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "file": "rostro-website-scroll.mp4"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "rostro-web-steps.webp",
+              "size": "full",
+              "alt": "rostro.app: the record, captions and export steps"
+            },
+            {
+              "file": "rostro-web-ask.webp",
+              "size": "full",
+              "alt": "rostro.app: \"Or just ask\" with the Rostro AI chat on a phone"
+            },
+            {
+              "file": "rostro-web-record.webp",
+              "size": "full",
+              "alt": "rostro.app: the teleprompter section with a giant \"record\" headline"
+            }
+          ]
+        },
         {
           "type": "richText",
           "html": "<h3>Hosted for $0</h3><p>The site is a static export on DigitalOcean App Platform's free static tier, with its CDN and HTTPS included. It deploys from main to rostro.app and from staging to a separate, unindexed staging site. It shares a DigitalOcean account with Teloa but runs as its own app, so the two never share a server.</p>"
@@ -168,10 +238,13 @@
           "type": "richText",
           "html": "<p>The demo follows one script from the tap on the phone to the database, then the jobs and services around it.</p>"
         },
-        { "type": "interactive", "demo": "rostro-architecture" },
+        {
+          "type": "interactive",
+          "demo": "rostro-architecture"
+        },
         {
           "type": "richText",
-          "html": "<ul><li><strong>Expo and React Native</strong> (SDK 58, New Architecture): one codebase for iOS and Android, cloud builds and over-the-air updates. Native code only where it earns its place: the editor engine, export, speech recognition and hand-off are local Swift and Kotlin modules.</li><li><strong>Supabase:</strong> Postgres suits a credit ledger. Row-level security on every table, ten Edge Functions, scheduled jobs, and storage for the sound library.</li><li><strong>Credits as an append-only ledger:</strong> balances are a view over it, spending is idempotent, and the app never writes a balance itself.</li><li><strong>AI only on the server:</strong> keys stay off the phone and spending is metered.</li><li><strong>RevenueCat</strong> over the App Store and Google Play: free until there's real revenue, and weeks of billing work saved.</li><li><strong>Licensed data suppliers instead of scraping:</strong> scraping breaks the platforms' terms and gets blocked; with suppliers, the legal risk sits with them.</li><li><strong>Resend</strong> for sign-in codes, because Supabase's built-in email can't send codes at scale.</li></ul><h3>Shipping safely</h3><p>There are two Supabase projects (dev and prod, with prod in its own paid organisation so a dev setting can never touch its billing), two branches (staging and main) and two apps on the phone (Rostro Test and the store app). A change goes from a task branch to staging, gets tested on my phone, then is released to main. Database migrations and functions go out first, then an over-the-air update or a store build. Updates only reach builds with a matching native fingerprint, never reload mid-video, and roll back by themselves if they crash at launch. CI runs type checks, lint, over 1,200 tests, Edge Function tests and database tests on every pull request.</p>"
+          "html": "<ul><li><strong>Expo and React Native</strong> (SDK 58, New Architecture): one codebase for iOS and Android, cloud builds and over-the-air updates. Native code only where it earns its place: the editor engine, export, speech recognition and hand-off are local Swift and Kotlin modules.</li><li><strong>Supabase:</strong> Postgres suits a credit ledger. Row-level security on every table, ten Edge Functions, scheduled jobs, and storage for the sound library.</li><li><strong>Credits as an append-only ledger:</strong> balances are a view over it, spending is idempotent, and the app never writes a balance itself.</li><li><strong>AI only on the server:</strong> keys stay off the phone and spending is metered.</li><li><strong>RevenueCat</strong> over the App Store and Google Play: free until there's real revenue, and weeks of billing work saved.</li><li><strong>Ideas</strong> draw on TikTok, Instagram and YouTube, refreshed once a day and shared by everyone who follows the same niche.</li><li><strong>Resend</strong> for sign-in codes, because Supabase's built-in email can't send codes at scale.</li></ul><h3>Shipping safely</h3><p>There are two Supabase projects (dev and prod, with prod in its own paid organisation so a dev setting can never touch its billing), two branches (staging and main) and two apps on the phone (Rostro Test and the store app). A change goes from a task branch to staging, gets tested on my phone, then is released to main. Database migrations and functions go out first, then an over-the-air update or a store build. Updates only reach builds with a matching native fingerprint, never reload mid-video, and roll back by themselves if they crash at launch. CI runs type checks, lint, over 1,200 tests, Edge Function tests and database tests on every pull request.</p>"
         }
       ]
     },
@@ -183,7 +256,10 @@
           "type": "richText",
           "html": "<p>PostHog does analytics, session replay and crash reports in one place; it replaced Sentry on 26 December. It's set up to learn how the product is used without learning about the people using it:</p><ul><li>Events go under a random ID made on the phone, and nobody is identified.</li><li>Only labels and counts are sent. A test fails if an event ever carries typed text.</li><li>Replays mask every input and image, and skip the camera screens entirely.</li><li>An in-app switch turns usage stats off; anonymous crash reports still come through.</li></ul><p>Alerts go to Slack, not email, because PostHog can't send its new-error alerts to email. A private channel gets new kinds of errors, errors that come back or spike, an hourly count only when an hour had errors, instant messages for moments like a sign-up, a purchase or a failed export (no names, emails or typed content), and the whole overview dashboard every morning at 9:00 Lagos time. The website's events already arrive; the app's start with its first store build.</p>"
         },
-        { "type": "interactive", "demo": "rostro-ops" }
+        {
+          "type": "interactive",
+          "demo": "rostro-ops"
+        }
       ]
     },
     {
