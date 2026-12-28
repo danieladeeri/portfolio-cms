@@ -7,8 +7,8 @@
   "role": "Product Designer & Engineer",
   "date": "2026-12-27T12:00:00.000Z",
   "websiteUrl": "https://teloa.xyz",
-  "cover": "teloa-cover-apps.webp",
-  "hero": "teloa-hero-apps.webp",
+  "cover": "teloa-cover-apps-v2.webp",
+  "hero": "teloa-hero-apps-v2.webp",
   "logo": "teloa-icon.svg",
   "logoBackground": "#0E0E0E",
   "order": 1,
@@ -128,7 +128,7 @@
         },
         {
           "type": "video",
-          "file": "teloa-intelligence-film.mp4"
+          "file": "teloa-intelligence-film-v2.mp4"
         }
       ]
     },
@@ -219,7 +219,7 @@
         },
         {
           "type": "video",
-          "file": "teloa-app-tour.mp4"
+          "file": "teloa-app-tour-v2.mp4"
         },
         {
           "type": "gallery",
