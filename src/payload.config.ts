@@ -51,7 +51,20 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname),
     },
-    meta: { titleSuffix: ' · Portfolio CMS' },
+    meta: {
+      titleSuffix: ' · Portfolio CMS',
+      icons: [
+        { rel: 'icon', type: 'image/png', url: '/brand/icon-light.png', media: '(prefers-color-scheme: light)' },
+        { rel: 'icon', type: 'image/png', url: '/brand/icon-dark.png', media: '(prefers-color-scheme: dark)' },
+      ],
+    },
+    // the look itself is in src/app/(payload)/custom.scss
+    components: {
+      graphics: { Icon: '/components/brand/Logo#BrandIcon', Logo: '/components/brand/Logo#BrandLogo' },
+      actions: ['/components/brand/ThemeSwitch#ThemeSwitch'],
+      afterLogin: ['/components/brand/ThemeSwitch#ThemeSwitch'],
+      beforeDashboard: ['/components/brand/Welcome#Welcome'],
+    },
     livePreview: {
       breakpoints: [
         { label: 'Mobile', name: 'mobile', width: 390, height: 844 },
@@ -63,6 +76,7 @@ export default buildConfig({
   cors: [portfolioUrl],
   csrf: [portfolioUrl],
   editor: lexicalEditor(),
+  i18n: { translations: { en: { general: { payloadSettings: 'Settings' } } } },
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),

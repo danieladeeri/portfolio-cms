@@ -29,8 +29,12 @@ import { PreviewComponent as PreviewComponent_a8a977ebc872c5d5ea7ee689724c0860 }
 import { BlocksFeatureClient as BlocksFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { TableFeatureClient as TableFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { UploadFeatureClient as UploadFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
-import { S3ClientUploadHandler as S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24 } from '@payloadcms/storage-s3/client'
+import { BrandIcon as BrandIcon_783c22b53d7b86bb1103bc322eb1604a } from '../../../components/brand/Logo'
+import { BrandLogo as BrandLogo_783c22b53d7b86bb1103bc322eb1604a } from '../../../components/brand/Logo'
+import { ThemeSwitch as ThemeSwitch_2deb16aa0f162b5a5133949485c0be3b } from '../../../components/brand/ThemeSwitch'
+import { Welcome as Welcome_944550472c2c5cd6e7f8d6c17fec6352 } from '../../../components/brand/Welcome'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
+import { S3ClientUploadHandler as S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24 } from '@payloadcms/storage-s3/client'
 
 /** @type import('payload').ImportMap */
 export const importMap = {
@@ -65,6 +69,10 @@ export const importMap = {
   "@payloadcms/richtext-lexical/client#BlocksFeatureClient": BlocksFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#TableFeatureClient": TableFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#UploadFeatureClient": UploadFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
-  "@payloadcms/storage-s3/client#S3ClientUploadHandler": S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24,
-  "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1
+  "/components/brand/Logo#BrandIcon": BrandIcon_783c22b53d7b86bb1103bc322eb1604a,
+  "/components/brand/Logo#BrandLogo": BrandLogo_783c22b53d7b86bb1103bc322eb1604a,
+  "/components/brand/ThemeSwitch#ThemeSwitch": ThemeSwitch_2deb16aa0f162b5a5133949485c0be3b,
+  "/components/brand/Welcome#Welcome": Welcome_944550472c2c5cd6e7f8d6c17fec6352,
+  "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1,
+  "@payloadcms/storage-s3/client#S3ClientUploadHandler": S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24
 }

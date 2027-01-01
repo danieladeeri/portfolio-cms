@@ -1,0 +1,595 @@
+/* The portfolio's look for the admin: its typeface, its dark and light colours
+   and its round shapes. The colours match src/app/globals.css in the portfolio.
+   Payload keeps its own styles in a cascade layer, so anything here wins. */
+
+/* ---------- colours ---------- */
+html {
+  --page: #ffffff;
+  --card: #ffffff;
+  --surface: #f6f6f6;
+  --surface-hover: #ececec;
+  --line: #e6e6e6;
+  --edge: rgb(0 0 0 / 0.05);
+  --ink: #171717;
+  --solid: #262626;
+  --on-solid: #ffffff;
+  --blue: #0008ff;
+  --green: #00822e;
+  --error: #b42318;
+  --amber: #8a5a00;
+
+  --theme-elevation-0: #ffffff;
+  --theme-elevation-50: #f6f6f6;
+  --theme-elevation-100: #efefef;
+  --theme-elevation-150: #e6e6e6;
+  --theme-elevation-200: #dadada;
+  --theme-elevation-250: #cacaca;
+  --theme-elevation-300: #b8b8b8;
+  --theme-elevation-350: #a3a3a3;
+  --theme-elevation-400: #6e6e6e;
+  --theme-elevation-450: #6b6b6b;
+  --theme-elevation-500: #666666;
+  --theme-elevation-550: #616161;
+  --theme-elevation-600: #565656;
+  --theme-elevation-650: #4a4a4a;
+  --theme-elevation-700: #3f3f3f;
+  --theme-elevation-750: #333333;
+  --theme-elevation-800: #262626;
+  --theme-elevation-850: #1f1f1f;
+  --theme-elevation-900: #1b1b1b;
+  --theme-elevation-950: #171717;
+  --theme-elevation-1000: #171717;
+}
+
+html[data-theme='dark'] {
+  --page: #0e0e0e;
+  --card: #1c1c1c;
+  --surface: #151515;
+  --surface-hover: #222222;
+  --line: #262626;
+  --edge: rgb(255 255 255 / 0.05);
+  --ink: #ececec;
+  --solid: #f2f2f2;
+  --on-solid: #171717;
+  --blue: #7c8bff;
+  --green: #3fc56d;
+  --error: #ff8a7a;
+  --amber: #f0cf65;
+
+  --theme-elevation-0: #0e0e0e;
+  --theme-elevation-50: #151515;
+  --theme-elevation-100: #1c1c1c;
+  --theme-elevation-150: #262626;
+  --theme-elevation-200: #2f2f2f;
+  --theme-elevation-250: #3a3a3a;
+  --theme-elevation-300: #4a4a4a;
+  --theme-elevation-350: #6a6a6a;
+  --theme-elevation-400: #8c8c8c;
+  --theme-elevation-450: #929292;
+  --theme-elevation-500: #9a9a9a;
+  --theme-elevation-550: #a5a5a5;
+  --theme-elevation-600: #b2b2b2;
+  --theme-elevation-650: #bfbfbf;
+  --theme-elevation-700: #cccccc;
+  --theme-elevation-750: #d9d9d9;
+  --theme-elevation-800: #ececec;
+  --theme-elevation-850: #ececec;
+  --theme-elevation-900: #f2f2f2;
+  --theme-elevation-950: #f2f2f2;
+  --theme-elevation-1000: #f2f2f2;
+}
+
+html,
+html[data-theme='dark'] {
+  /* status colours: the brand colour in the middle, fading to the page and to the text */
+  @each $name, $color in (success: green, error: error, warning: amber) {
+    @for $i from 1 through 19 {
+      $step: $i * 50;
+      @if $step <= 500 {
+        --theme-#{$name}-#{$step}: color-mix(in srgb, var(--#{$color}) #{8 + $i * 9.2%}, var(--page));
+      } @else {
+        --theme-#{$name}-#{$step}: color-mix(in srgb, var(--#{$color}) #{100% - ($i - 10) * 8%}, var(--ink));
+      }
+    }
+  }
+
+  --theme-bg: var(--page);
+  --theme-text: var(--ink);
+  --theme-input-bg: var(--surface);
+  --theme-border-color: var(--line);
+
+  --font-body: var(--font-pixel), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: var(--font-body);
+  --style-radius-s: 12px;
+  --style-radius-m: 18px;
+  --style-radius-l: 26px;
+  --accessibility-outline: 2px solid var(--blue);
+  --app-header-height: 72px;
+}
+
+body {
+  letter-spacing: -0.03em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection {
+  background: var(--solid);
+  color: var(--on-solid) !important;
+}
+/* the typeface has one weight; a browser-made bold smears it */
+body :is(h1, h2, h3, h4, h5, h6, b, strong, th, button, a, label, span, div, p) {
+  font-synthesis-weight: none;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.05em;
+}
+code,
+pre,
+.code-editor {
+  letter-spacing: 0;
+}
+
+/* ---------- mark, theme switch ---------- */
+.brand-icon {
+  width: 26px;
+  height: 26px;
+  max-width: none;
+  border-radius: 50%;
+}
+.brand-logo {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+
+  img {
+    border-radius: 50%;
+  }
+  h1 {
+    font-size: 28px;
+    line-height: 1;
+  }
+}
+.theme-switch {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--ink);
+  cursor: pointer;
+
+  &:hover {
+    background: var(--surface-hover);
+  }
+}
+
+/* ---------- buttons ---------- */
+.btn,
+.btn--withPopup .popup-button {
+  border-radius: 50px;
+}
+.btn--style-primary {
+  --color: var(--on-solid);
+  --bg-color: var(--solid);
+  --hover-bg: color-mix(in srgb, var(--solid) 86%, var(--page));
+}
+.btn--style-secondary {
+  --bg-color: var(--surface);
+  --btn-border: 1px solid var(--line);
+  --hover-bg: var(--surface-hover);
+  --hover-color: var(--ink);
+  --hover-btn-border: 1px solid var(--line);
+}
+.btn--size-medium {
+  --btn-padding-inline-start: 18px;
+  --btn-padding-inline-end: 18px;
+}
+.btn--size-large {
+  --btn-padding-inline-start: 24px;
+  --btn-padding-inline-end: 24px;
+}
+
+/* ---------- header ---------- */
+.step-nav__home {
+  width: 30px;
+  height: 30px;
+
+  .brand-icon {
+    width: 30px;
+    height: 30px;
+  }
+}
+.hamburger {
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--edge);
+
+  &:hover {
+    background: var(--surface-hover);
+    box-shadow: inset 0 0 0 1px var(--edge);
+  }
+}
+.app-header__account svg {
+  width: 36px;
+  height: 36px;
+}
+
+/* ---------- side menu ---------- */
+.nav-group__toggle {
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: var(--theme-elevation-500);
+}
+.nav-group {
+  margin-bottom: 20px;
+}
+.nav__link {
+  margin-inline: -14px;
+  padding: 9px 14px;
+  border-radius: 50px;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--surface);
+  }
+}
+div.nav__link,
+.nav__link:has(.nav__link-indicator) {
+  background: var(--solid);
+  color: var(--on-solid);
+}
+.nav__link-indicator {
+  display: none;
+}
+
+/* ---------- dashboard ---------- */
+.welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 26px 6px 22px;
+
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1;
+  }
+  > div {
+    display: flex;
+    gap: 8px;
+  }
+  a {
+    padding: 11px 20px;
+    border-radius: 50px;
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--edge);
+    text-decoration: none;
+
+    &:hover {
+      background: var(--surface-hover);
+    }
+  }
+}
+.collections__wrap {
+  gap: 30px;
+}
+.collections__group {
+  gap: 12px;
+}
+.collections__label {
+  font-size: 15px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--theme-elevation-500);
+}
+.collections__card-list {
+  gap: 10px;
+}
+.card {
+  min-height: 118px;
+  padding: 22px 20px 20px 24px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  transition: background-color 0.2s, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+
+  &--has-onclick:hover {
+    border: 0;
+    background: var(--surface-hover);
+    box-shadow: inset 0 0 0 1px var(--edge);
+    transform: scale(0.985);
+  }
+}
+.card__title {
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.card__actions .btn__icon {
+  width: 32px;
+  height: 32px;
+  padding: 5px;
+  border: 0;
+  background: var(--card);
+  box-shadow: inset 0 0 0 1px var(--line);
+
+  &:hover {
+    border: 0;
+    background: var(--solid);
+    color: var(--on-solid);
+
+    .stroke {
+      stroke: var(--on-solid);
+    }
+  }
+}
+
+/* ---------- lists ---------- */
+.list-header {
+  padding-top: 14px;
+}
+.list-header__title,
+.doc-header__title {
+  font-size: 40px;
+  line-height: 1.1;
+}
+.list-header__title-actions .btn {
+  --color: var(--on-solid);
+  --bg-color: var(--solid);
+  --hover-color: var(--on-solid);
+  --hover-bg: color-mix(in srgb, var(--solid) 86%, var(--page));
+  --btn-padding-inline-start: 14px;
+  --btn-padding-inline-end: 14px;
+  --btn-padding-block-start: 4px;
+  --btn-padding-block-end: 4px;
+}
+.pill {
+  border-radius: 50px;
+}
+.pill--size-small {
+  --pill-padding-inline-start: 10px;
+  --pill-padding-inline-end: 10px;
+}
+.search-bar {
+  min-height: 52px;
+  border-radius: 26px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.search-bar .icon--search {
+  margin-inline-start: 6px;
+}
+.search-bar .search-filter input {
+  border: 0;
+  border-radius: 26px;
+  padding-inline-start: 50px;
+  box-shadow: none;
+}
+.list-controls .search-bar__actions .pill {
+  padding: 5px 6px 5px 13px;
+}
+.table tbody tr:nth-child(odd) {
+  border-radius: 18px;
+}
+.table tbody tr:hover {
+  background: var(--surface-hover);
+
+  td:first-child {
+    border-start-start-radius: 18px;
+    border-end-start-radius: 18px;
+  }
+  td:last-child {
+    border-start-end-radius: 18px;
+    border-end-end-radius: 18px;
+  }
+}
+.table td a {
+  text-decoration-color: var(--theme-elevation-300);
+  text-underline-offset: 4px;
+}
+.paginator__page {
+  border-radius: 50%;
+}
+
+/* ---------- forms ---------- */
+.field-type input:not([type='checkbox'], [type='radio'], .section-title__input),
+.react-select .rs__control {
+  min-height: 46px;
+  border-radius: 16px;
+}
+.field-type textarea,
+.field-type .textarea-outer {
+  border-radius: 18px;
+}
+.checkbox-input__input {
+  border-radius: 7px;
+  box-shadow: none !important;
+}
+.checkbox-input--checked .checkbox-input__input {
+  border-color: var(--solid);
+  background: var(--solid);
+
+  .stroke {
+    stroke: var(--on-solid);
+  }
+}
+.checkbox-input:not(.checkbox-input--read-only):focus-within .checkbox-input__input {
+  box-shadow: 0 0 0 2px var(--blue) !important;
+}
+.btn--disabled {
+  --color: var(--theme-elevation-400) !important;
+  --hover-color: var(--theme-elevation-400) !important;
+}
+.btn--disabled.btn--style-primary {
+  --bg-color: var(--surface-hover);
+  --hover-bg: var(--surface-hover);
+}
+.doc-controls__dots,
+.live-preview-toggler,
+.preview-btn {
+  border-color: var(--line);
+  border-radius: 50%;
+}
+.doc-controls__dots:hover {
+  border-color: var(--line);
+  background: var(--surface-hover);
+}
+
+/* ---------- menus, dialogs ---------- */
+.popup__content {
+  border-radius: 22px;
+  background: var(--card);
+  box-shadow: 0 18px 50px rgb(0 0 0 / 0.22), inset 0 0 0 1px var(--line);
+}
+.popup__caret {
+  display: none;
+}
+
+/* ---------- sign in ---------- */
+.login .theme-switch {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+}
+.login .btn--size-large {
+  --btn-padding-block-start: 13px;
+  --btn-padding-block-end: 13px;
+}
+
+@media (width <= 768px) {
+  .welcome h1,
+  .list-header__title,
+  .doc-header__title {
+    font-size: 30px;
+  }
+  .card {
+    min-height: 92px;
+    padding: 18px 16px 16px 18px;
+    border-radius: 24px;
+  }
+  .card__title {
+    font-size: 16px;
+  }
+}
+
+/* ---------- finishing ---------- */
+.field-type input:not([type='checkbox'], [type='radio']),
+.field-type textarea,
+.field-type .textarea-outer,
+.react-select .rs__control,
+.radio-input__styled-radio,
+.file-field,
+.upload-relationship-details {
+  box-shadow: none !important;
+}
+.date-time-picker .react-datepicker__input-container input {
+  height: 46px;
+}
+.checkbox-input__input,
+.radio-input__styled-radio {
+  border-color: var(--theme-elevation-250);
+}
+.auth-fields {
+  border-radius: 30px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+
+  input:not([type='checkbox']) {
+    background: var(--card);
+  }
+}
+
+/* section and block rows */
+.collapsible {
+  overflow: clip;
+  border-color: var(--line);
+  border-radius: 22px;
+
+  &--style-default:hover {
+    border-color: var(--theme-elevation-250);
+  }
+}
+.collapsible__toggle-wrap {
+  padding-block: 11px;
+  border-radius: 0;
+}
+.array-field__draggable-rows,
+.blocks-field__rows {
+  gap: 8px;
+}
+
+/* filters, files, editor */
+.where-builder,
+.column-selector,
+.list-controls .rah-static .where-builder {
+  border-radius: 26px;
+}
+.file-field {
+  overflow: clip;
+  border-radius: 26px;
+}
+.fixed-toolbar {
+  border-color: var(--line);
+  border-radius: 18px;
+}
+.toolbar-popup__dropdown-items,
+.slash-menu-popup {
+  border-radius: 16px;
+}
+
+/* the current tab stays readable; only real dead ends are greyed out */
+.doc-tab.btn--disabled {
+  --color: var(--ink) !important;
+  --hover-color: var(--ink) !important;
+}
+.doc-controls__controls .btn,
+.doc-controls__controls > *,
+.live-preview-toggler,
+.preview-btn {
+  flex-shrink: 0;
+}
+.doc-controls .live-preview-toggler,
+.doc-controls .preview-btn {
+  width: 32px;
+  min-width: 32px;
+}
+.date-time-picker__icon-wrap {
+  height: 100%;
+}
+
+/* messages */
+.payload-toast-container .payload-toast-item {
+  border-radius: 22px;
+  font-family: var(--font-body);
+  letter-spacing: -0.03em;
+}
+/* bold has to be visible while writing, so here the browser may thicken the letters */
+.rich-text-lexical :is(strong, b, .LexicalEditorTheme__textBold),
+.rich-text-lexical :is(strong, b, .LexicalEditorTheme__textBold) * {
+  font-synthesis-weight: auto;
+}
+.id-label {
+  border-radius: 50px;
+  padding-inline: 14px;
+  font-family: var(--font-body);
+}
+.app-header__account {
+  display: grid;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+@media (width <= 768px) {
+  .doc-controls__controls .btn--size-medium {
+    --btn-padding-inline-start: 13px;
+    --btn-padding-inline-end: 13px;
+  }
+}
