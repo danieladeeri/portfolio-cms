@@ -3,6 +3,7 @@ import * as migration_20261205_111436_storage_fields from './20261205_111436_sto
 import * as migration_20261205_214908_hide_testimonials from './20261205_214908_hide_testimonials';
 import * as migration_20261227_093330_interactive_block from './20261227_093330_interactive_block';
 import * as migration_20261227_174311_project_hero from './20261227_174311_project_hero';
+import * as migration_20270101_171934_private_finance from './20270101_171934_private_finance';
 
 export const migrations = [
   {
@@ -28,6 +29,11 @@ export const migrations = [
   {
     up: migration_20261227_174311_project_hero.up,
     down: migration_20261227_174311_project_hero.down,
-    name: '20261227_174311_project_hero'
+    name: '20261227_174311_project_hero',
+  },
+  {
+    up: migration_20270101_171934_private_finance.up,
+    down: migration_20270101_171934_private_finance.down,
+    name: '20270101_171934_private_finance'
   },
 ];

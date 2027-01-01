@@ -9,6 +9,7 @@ import { fileURLToPath } from 'url'
 
 import { Articles } from './collections/Articles'
 import { Education } from './collections/Education'
+import { FinanceEntries, FinanceSubscriptions } from './collections/Finance'
 import { Media } from './collections/Media'
 import { Projects } from './collections/Projects'
 import { Testimonials } from './collections/Testimonials'
@@ -58,7 +59,7 @@ export default buildConfig({
       ],
     },
   },
-  collections: [Projects, Articles, Media, Testimonials, Education, Users],
+  collections: [Projects, Articles, Media, Testimonials, Education, FinanceEntries, FinanceSubscriptions, Users],
   cors: [portfolioUrl],
   csrf: [portfolioUrl],
   editor: lexicalEditor(),

@@ -72,6 +72,8 @@ export interface Config {
     media: Media;
     testimonials: Testimonial;
     education: Education;
+    'finance-entries': FinanceEntry;
+    'finance-subscriptions': FinanceSubscription;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -85,6 +87,8 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     testimonials: TestimonialsSelect<false> | TestimonialsSelect<true>;
     education: EducationSelect<false> | EducationSelect<true>;
+    'finance-entries': FinanceEntriesSelect<false> | FinanceEntriesSelect<true>;
+    'finance-subscriptions': FinanceSubscriptionsSelect<false> | FinanceSubscriptionsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -459,6 +463,47 @@ export interface Education {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "finance-entries".
+ */
+export interface FinanceEntry {
+  id: number;
+  kind: 'income' | 'expense';
+  source?: string | null;
+  amount?: number | null;
+  tag?: string | null;
+  /**
+   * Like 2027-01-31.
+   */
+  date?: string | null;
+  year: number;
+  month: number;
+  /**
+   * Set when a subscription added this row.
+   */
+  subscription?: (number | null) | FinanceSubscription;
+  notionId?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "finance-subscriptions".
+ */
+export interface FinanceSubscription {
+  id: number;
+  name: string;
+  amount: number;
+  day: number;
+  active?: boolean | null;
+  /**
+   * The last month this was added to.
+   */
+  addedThrough?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
 export interface User {
@@ -526,6 +571,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'education';
         value: number | Education;
+      } | null)
+    | ({
+        relationTo: 'finance-entries';
+        value: number | FinanceEntry;
+      } | null)
+    | ({
+        relationTo: 'finance-subscriptions';
+        value: number | FinanceSubscription;
       } | null)
     | ({
         relationTo: 'users';
@@ -749,6 +802,36 @@ export interface EducationSelect<T extends boolean = true> {
   institution?: T;
   year?: T;
   order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "finance-entries_select".
+ */
+export interface FinanceEntriesSelect<T extends boolean = true> {
+  kind?: T;
+  source?: T;
+  amount?: T;
+  tag?: T;
+  date?: T;
+  year?: T;
+  month?: T;
+  subscription?: T;
+  notionId?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "finance-subscriptions_select".
+ */
+export interface FinanceSubscriptionsSelect<T extends boolean = true> {
+  name?: T;
+  amount?: T;
+  day?: T;
+  active?: T;
+  addedThrough?: T;
   updatedAt?: T;
   createdAt?: T;
 }
